@@ -1,0 +1,96 @@
+{
+ "measured": true,
+ "complete": true,
+ "total_cost_usd": 0.9755,
+ "totals": {
+  "input_tokens": 6062,
+  "output_tokens": 45453,
+  "cache_read_input_tokens": 1536704,
+  "cache_creation_input_tokens": 142089,
+  "total_tokens": 51515,
+  "total_cost_usd": 0.9755469
+ },
+ "by_agent": {
+  "panel": 0.3382,
+  "anchor_writer": 0.0104,
+  "assessor": 0.1679,
+  "blind_check": 0.0688,
+  "judge_completeness": 0.0737,
+  "judge_correctness": 0.1175,
+  "judge_groundedness": 0.0997,
+  "resolver": 0.0994
+ },
+ "tokens_by_agent": {
+  "panel": {
+   "input_tokens": 1455,
+   "output_tokens": 16565,
+   "cache_read_input_tokens": 531099,
+   "cache_creation_input_tokens": 46610,
+   "total_tokens": 18020
+  },
+  "anchor_writer": {
+   "input_tokens": 339,
+   "output_tokens": 848,
+   "cache_read_input_tokens": 12530,
+   "cache_creation_input_tokens": 0,
+   "total_tokens": 1187
+  },
+  "assessor": {
+   "input_tokens": 708,
+   "output_tokens": 8456,
+   "cache_read_input_tokens": 182286,
+   "cache_creation_input_tokens": 25467,
+   "total_tokens": 9164
+  },
+  "blind_check": {
+   "input_tokens": 695,
+   "output_tokens": 2147,
+   "cache_read_input_tokens": 132887,
+   "cache_creation_input_tokens": 13052,
+   "total_tokens": 2842
+  },
+  "judge_completeness": {
+   "input_tokens": 706,
+   "output_tokens": 3272,
+   "cache_read_input_tokens": 138703,
+   "cache_creation_input_tokens": 10262,
+   "total_tokens": 3978
+  },
+  "judge_correctness": {
+   "input_tokens": 745,
+   "output_tokens": 5162,
+   "cache_read_input_tokens": 224335,
+   "cache_creation_input_tokens": 16780,
+   "total_tokens": 5907
+  },
+  "judge_groundedness": {
+   "input_tokens": 712,
+   "output_tokens": 4645,
+   "cache_read_input_tokens": 191373,
+   "cache_creation_input_tokens": 13072,
+   "total_tokens": 5357
+  },
+  "resolver": {
+   "input_tokens": 702,
+   "output_tokens": 4358,
+   "cache_read_input_tokens": 123491,
+   "cache_creation_input_tokens": 16846,
+   "total_tokens": 5060
+  }
+ },
+ "sessions": 14,
+ "readable": 14,
+ "unreadable": 0,
+ "missing": 0,
+ "unpriced": 0,
+ "why": "",
+ "executor": {
+  "source": "bundle",
+  "executors": [
+   {
+    "harness": "claude-sdk",
+    "model": "claude-sonnet-5-5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+19:03:30  === panel: 1 cycles, bundle [job folder 41501513]/engines/panel, executor [{"harness": "claude-sdk", "model": "claude-sonnet-5-5"}] ===
+19:03:30  the whole run has 180 minutes
+19:03:34  --- OBSERVE : ANCHOR ---
+19:03:34  dispatch [job folder 41501513]/engines/panel/observe/anchor_writer
+19:03:54      anchor written from the question: [text removed: written by a model]
+19:03:54  === cycle 1 / 1 : WORKER ===
+19:03:54    dispatch [job folder 41501513]/engines/panel
+19:07:18      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+19:07:18      sealed_hash        OK           7b8a6d406113
+19:07:18      must_settled       OK           no critical or major finding to settle
+19:07:18      seal_replays       REJECT       REPLAY_UNAVAILABLE: the written form needs task_class CRAFT in contract.json, got 'CHECKABLE'
+19:07:18      RETRY worker            once, told why: the sealed version cannot be re-run from its own rule.json: REPLAY_UNAVAILABLE: the written form needs task_class CRAFT in contract.json, got 'CHECKABLE'
+19:07:18    dispatch [job folder 41501513]/engines/panel (resume 5d6cab2d)
+19:07:39      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+19:07:39      sealed_hash        OK           7b8a6d406113
+19:07:39      must_settled       OK           no critical or major finding to settle
+19:07:39      seal_replays       OK           REPLAY_WRITTEN: written deliverable: nothing to re-run, judges only
+19:07:39      changes_were_named OK           cycle 1 has no parent
+19:07:39      losses_accounted   OK           cycle 1 has no parent
+19:07:39      inputs_traceable   CANNOT_TELL  no inputs file to trace
+19:07:39      alternative_was_measured OK           3 candidates scored the same way [text removed: written by a model]
+19:07:39      goal_kept          REJECT       1 of 7 task_asks are not task.md's own words [text removed: written by a model]
+19:07:39      beats_simpler      OK           no worse than the simpler alternative on 1 measure(s)
+19:07:39  HALT: first draft only (arm F)
+19:07:39  === cost: $0.1965 over 2 sessions; by agent {'panel': 0.1856, 'anchor_writer': 0.0108} ===
+19:07:39  === finished: cycles=1 decision= gate= halted=True first draft only (arm F) ===

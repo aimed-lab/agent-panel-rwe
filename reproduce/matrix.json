@@ -1,0 +1,26 @@
+{
+  "about": "The arms and run counts that enter the paper's tables, as settings for reproduce/run.py. Each arm names the study's runner script, the letter it was given in the study and the environment values it read. Counts are the numbers of runs analysed per arm, not the numbers of jobs started in the study (arm L needed 73 jobs for its 31 finished runs). The post hoc single pass of the judges' model is not listed: see reproduce/MODELS_AND_SETTINGS.md.",
+  "total_runs": 182,
+  "copy_into_run": ["engines/lg-evidence/cyclecheck.py"],
+  "arms": {
+    "A": {"driver": "study_scripts/dyn_arm.py", "letter": "S", "env": {"MAXC": 2}},
+    "B": {"driver": "study_scripts/dyn_arm.py", "letter": "F", "env": {"MAXC": 2}},
+    "C": {"driver": "study_scripts/dyn_arm.py", "letter": "N", "env": {"MAXC": 2}},
+    "D": {"driver": "study_scripts/dyn_arm.py", "letter": "R", "env": {"MAXC": 2}},
+    "L": {"driver": "study_scripts/dyn_arm.py", "letter": "N", "env": {"MAXC": 2, "EXECUTOR": "study_scripts/roles/roles_luna_j.json"}},
+    "M": {"driver": "study_scripts/dyn_arm.py", "letter": "N", "env": {"MAXC": 2, "EXECUTOR": "study_scripts/roles/roles_haiku_w.json"}},
+    "H": {"driver": "study_scripts/dyn_arm.py", "letter": "N", "env": {"MAXC": 2, "EXECUTOR": "study_scripts/roles/roles_haiku_all.json"}},
+    "P2": {"driver": "study_scripts/dyn_arm.py", "letter": "N", "env": {"MAXC": 2}},
+    "S2": {"driver": "study_scripts/dyn_arm_mw.py", "letter": "B", "env": {"MAXC": 2}}
+  },
+  "tasks": {
+    "rwe1": {"runs": {"A": 10, "B": 10, "C": 10, "D": 10, "L": 10, "M": 10, "H": 10},
+             "arm_env": {"D": {"D_TARGET": 1.05}}},
+    "hab": {"runs": {"A": 10, "B": 10, "C": 10, "D": 10, "L": 10, "P2": 10, "S2": 10},
+            "arm_env": {"D": {"D_TARGET": 4.28}}},
+    "ehrsql": {"runs": {"A": 8, "B": 7, "C": 5, "D": 5, "L": 10},
+               "arm_env": {"D": {"D_TARGET": 1.81}}},
+    "faers": {"runs": {"A": 1, "B": 1, "C": 1, "L": 1}},
+    "faers_masked": {"runs": {"A": 1, "B": 1, "C": 1}}
+  }
+}

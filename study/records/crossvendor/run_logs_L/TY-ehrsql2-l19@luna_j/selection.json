@@ -1,0 +1,103 @@
+{
+ "selected_id": "v1",
+ "basis": "the version the resolver rewound to; the resolver's final decision was rewind to v1",
+ "deliverable": "prediction.json",
+ "sha256": "6e869c65455333cc79904c4995795596abe43dcb413ab5508b23c420030efdff",
+ "cycles_run": 1,
+ "cycles_requested": 2,
+ "stopped_early": null,
+ "closing": {
+  "termination_reason": "round_cap",
+  "shipped": "v1",
+  "assessed": true,
+  "integrity": {
+   "version": "v1",
+   "read": true,
+   "items": []
+  },
+  "concerns": [
+   {
+    "id": "U1",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U2",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U3",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U4",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U5",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U6",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U7",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   }
+  ],
+  "unchecked": 3,
+  "unchecked_unread": [],
+  "outside_check": null,
+  "decider": "rewind"
+ },
+ "closing_turn": {
+  "attempted": false,
+  "skipped": "the closing turn is turned off for this run (--no-closing)"
+ },
+ "closing_enabled": false,
+ "audit": [
+  {
+   "cycle": 1,
+   "outside_check": "no earlier version",
+   "best_so_far_moved": null,
+   "resolver_decided": "continue",
+   "self_score": 75,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "REJECT",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": [
+    "C1"
+   ]
+  },
+  {
+   "cycle": 2,
+   "outside_check": "king",
+   "best_so_far_moved": false,
+   "resolver_decided": "rewind",
+   "self_score": 82,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "REJECT",
+    "inputs_traceable": "OK",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": [
+    "C4"
+   ]
+  }
+ ]
+}

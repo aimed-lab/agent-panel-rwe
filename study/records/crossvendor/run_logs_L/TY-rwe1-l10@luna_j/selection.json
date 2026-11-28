@@ -1,0 +1,69 @@
+{
+ "selected_id": "v1",
+ "basis": "the version the resolver rewound to; the resolver's final decision was rewind to v1",
+ "deliverable": "answer.json",
+ "sha256": "f37bb5b48d70e6b06afbdac804e4d33f7e0121f46ef4a7b0ed55716c1d68f1ff",
+ "cycles_run": 1,
+ "cycles_requested": 2,
+ "stopped_early": null,
+ "closing": {
+  "termination_reason": "round_cap",
+  "shipped": "v1",
+  "assessed": true,
+  "integrity": {
+   "version": "v1",
+   "read": true,
+   "items": []
+  },
+  "concerns": [
+   {
+    "id": "U1",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   }
+  ],
+  "unchecked": 2,
+  "unchecked_unread": [],
+  "outside_check": null,
+  "decider": "rewind"
+ },
+ "closing_turn": {
+  "attempted": false,
+  "skipped": "the closing turn is turned off for this run (--no-closing)"
+ },
+ "closing_enabled": false,
+ "audit": [
+  {
+   "cycle": 1,
+   "outside_check": "no earlier version",
+   "best_so_far_moved": null,
+   "resolver_decided": "continue",
+   "self_score": 91,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "REJECT",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": []
+  },
+  {
+   "cycle": 2,
+   "outside_check": "king",
+   "best_so_far_moved": false,
+   "resolver_decided": "rewind",
+   "self_score": 98,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "REJECT",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "REJECT",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": []
+  }
+ ]
+}

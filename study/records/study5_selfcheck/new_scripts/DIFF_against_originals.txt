@@ -1,0 +1,46 @@
+1c1,2
+< """One arm of the dynamic-judges test. usage: dyn_arm.py <A|D|F|N|S> <run dir> [--dry]
+---
+> """One arm of the dynamic-judges test. usage: dyn_arm_mw.py <A|B|D|F|N|S> <run dir> [--dry]
+> (dyn_arm_mw.py is dyn_arm.py plus arm B. B: the engine's worker makes v1, then the same worker session gets one fixed self-check turn and seals v2; no judges, assessor, outside check or resolver.)
+160a162,189
+> if arm == "B":                                     # matched worker: v1, then ONE self-check turn in the same worker session. Nothing but the worker is ever dispatched
+>     import hashlib
+>     # The fixed prompt of the locked plan, section 3. It is the whole cycle 2 instruction: sent as written, also where the engine repeats the instruction inside a nudge.
+>     HEAD = "Run CYCLE 2 only, then stop and report.\n"
+>     SELF_CHECK = (HEAD + "No reviewer has looked at your work and there are no review files. Re-read ./task.md. Check your deliverable "
+>                   "against every requirement, test it where you can, and fix anything wrong. Build on ./panel/versions/v1. Seal as v2. "
+>                   "If nothing needs fixing, say so and seal the same outputs as v2.")
+>     ENV_NOTE = "\nIf you write a program, this run has its own Python environment at "      # the engine's own note, kept as in group A
+>     _send = dispatch.run_agent
+> 
+>     def run_agent(agent, prompt, **kw):
+>         if os.path.basename(os.path.dirname(os.path.realpath(agent))) in ("agents", "observe"):
+>             raise dispatch.AgentFailed("group B dispatches the worker only; %s was not called" % os.path.basename(agent))
+>         a = prompt.find(HEAD)
+>         if a >= 0:                                 # the engine's cycle 2 instruction: everything from its first line up to the environment note is replaced
+>             z = prompt.find(ENV_NOTE, a)
+>             prompt = prompt[:a] + SELF_CHECK + (prompt[z:] if z >= 0 else "")
+>             if re.search(r"resolver|panel/assess|adjudicate|judges|panel|must_settle", prompt[a:]):
+>                 raise dispatch.AgentFailed("group B: review words are left in the cycle 2 prompt; not sent")
+>         sent = dispatch._preface(agent) + prompt   # what the agent receives: the engine's tool note, then the prompt
+>         graph.log(run, "  group B prompt sent (sha256 %s, %d chars):\n%s\n  group B prompt end" % (hashlib.sha256(sent.encode()).hexdigest(), len(sent), sent))
+>         return _send(agent, prompt, **kw)
+>     dispatch.run_agent = run_agent
+> 
+>     def after_v1(state):                           # where the judges would start: the engine's own worker step as cycle 2, then the engine's own halt
+>         out = _worker({**state, "cycle": 2})
+>         return out if out["halted"] else graph._halt(out, "v2 is sealed (group B: one self-check turn, no review)")
+>     graph.judges_node = after_v1
+7c7
+< [ -d $T/test/start ] || cp -R $B/test/start $T/test/; cp $B/test/dyn_arm.py $T/test/
+---
+> [ -d $T/test/start ] || cp -R $B/test/start $T/test/; cp $B/test/dyn_arm_mw.py $T/test/
+33c33
+<   ENGINE=$ENG MAXC=${MAXC:-2} EXECUTOR=$ex $T/ctools/lgvenv/bin/python $T/test/dyn_arm.py ${ARM:-D} $d/work > $d.out 2>&1 & PIDS="$PIDS $!"
+---
+>   ENGINE=$ENG MAXC=${MAXC:-2} EXECUTOR=$ex $T/ctools/lgvenv/bin/python $T/test/dyn_arm_mw.py ${ARM:-D} $d/work > $d.out 2>&1 & PIDS="$PIDS $!"
+11c11
+< bash $T/${ENTER:-enter.sh} env MAXC="${MAXC:-2}" EXECUTOR="$EXECUTOR" ARM="${ARM:-D}" D_TARGET="$D_TARGET" D_ROUNDS="$D_ROUNDS" START="$START" PEERS="$PEERS" bash $T/run_inside2.sh "$@"
+---
+> bash $T/${ENTER:-enter.sh} env MAXC="${MAXC:-2}" EXECUTOR="$EXECUTOR" ARM="${ARM:-D}" D_TARGET="$D_TARGET" D_ROUNDS="$D_ROUNDS" START="$START" PEERS="$PEERS" bash $T/run_inside2_mw.sh "$@"

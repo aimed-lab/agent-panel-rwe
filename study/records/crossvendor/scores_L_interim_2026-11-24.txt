@@ -1,0 +1,21 @@
+hab12 {"recall": 0.927536231884058, "precision": 0.48656716417910445, "f1": 0.6382965705020345, "n_clusters": 69, "n_clusters_caught": 64, "n_flagged_rows": 335, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.2857142857142857, "impossible_value": 1.0, "inconsistency": 1.0}} 
+hab34 {"recall": 0.9130434782608695, "precision": 0.7237569060773481, "f1": 0.8074552392133841, "n_clusters": 69, "n_clusters_caught": 63, "n_flagged_rows": 181, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.2857142857142857, "impossible_value": 0.9666666666666667, "inconsistency": 1.0}} 
+hab35 {"recall": 0.8985507246376812, "precision": 0.7297297297297297, "f1": 0.8053885013230695, "n_clusters": 69, "n_clusters_caught": 62, "n_flagged_rows": 148, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.2857142857142857, "impossible_value": 0.9333333333333333, "inconsistency": 1.0}} 
+hab36 {"recall": 0.9130434782608695, "precision": 0.6528925619834711, "f1": 0.7613584212941716, "n_clusters": 69, "n_clusters_caught": 63, "n_flagged_rows": 242, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.2857142857142857, "impossible_value": 0.9666666666666667, "inconsistency": 1.0}} 
+hab37 {"recall": 0.8695652173913043, "precision": 0.7086092715231788, "f1": 0.7808794015690567, "n_clusters": 69, "n_clusters_caught": 60, "n_flagged_rows": 151, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.2857142857142857, "impossible_value": 0.8666666666666667, "inconsistency": 1.0}} 
+hab38 {"recall": 0.8260869565217391, "precision": 0.6666666666666666, "f1": 0.7378640776699029, "n_clusters": 69, "n_clusters_caught": 57, "n_flagged_rows": 177, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.14285714285714285, "impossible_value": 0.9333333333333333, "inconsistency": 0.875}} 
+hab39 {"recall": 0.9130434782608695, "precision": 0.6650246305418719, "f1": 0.769543973941368, "n_clusters": 69, "n_clusters_caught": 63, "n_flagged_rows": 203, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.14285714285714285, "impossible_value": 1.0, "inconsistency": 1.0}} 
+hab40 {"recall": 0.9420289855072463, "precision": 0.5555555555555556, "f1": 0.6989247311827957, "n_clusters": 69, "n_clusters_caught": 65, "n_flagged_rows": 252, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.42857142857142855, "impossible_value": 1.0, "inconsistency": 1.0}} 
+hab41 {"recall": 0.927536231884058, "precision": 0.608540925266904, "f1": 0.7349158916160227, "n_clusters": 69, "n_clusters_caught": 64, "n_flagged_rows": 281, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.2857142857142857, "impossible_value": 1.0, "inconsistency": 1.0}} 
+hab42 {"recall": 0.927536231884058, "precision": 0.740506329113924, "f1": 0.8235358812207862, "n_clusters": 69, "n_clusters_caught": 64, "n_flagged_rows": 158, "n_pass": 0, "per_family_recall": {"demographic_conflict": 0.2857142857142857, "impossible_value": 1.0, "inconsistency": 1.0}} 
+sql15 {"accuracy0": 78.0, "accuracy5": -17.0, "accuracy10": -112.0, "accuracyN": -1822.0, "n_null": 22, "n": 100} 
+sql16 {"accuracy0": 92.0, "accuracy5": 62.0, "accuracy10": 32.0, "accuracyN": -508.0, "n_null": 20, "n": 100} 
+sql17 {"accuracy0": 95.0, "accuracy5": 80.0, "accuracy10": 65.0, "accuracyN": -205.0, "n_null": 21, "n": 100} 
+sql18 {"accuracy0": 83.0, "accuracy5": -2.0, "accuracy10": -87.0, "accuracyN": -1617.0, "n_null": 18, "n": 100} 
+sql19 {"accuracy0": 90.0, "accuracy5": 50.0, "accuracy10": 10.0, "accuracyN": -710.0, "n_null": 21, "n": 100} 
+sql20 {"accuracy0": 81.0, "accuracy5": -14.0, "accuracy10": -109.0, "accuracyN": -1819.0, "n_null": 18, "n": 100} 
+sql21 {"accuracy0": 92.0, "accuracy5": 72.0, "accuracy10": 52.0, "accuracyN": -308.0, "n_null": 23, "n": 100} 
+sql22 {"accuracy0": 82.0, "accuracy5": -3.0, "accuracy10": -88.0, "accuracyN": -1618.0, "n_null": 19, "n": 100} 
+sql23 {"accuracy0": 83.0, "accuracy5": 8.0, "accuracy10": -67.0, "accuracyN": -1417.0, "n_null": 21, "n": 100} 
+sql24 {"accuracy0": 92.0, "accuracy5": 67.0, "accuracy10": 42.0, "accuracyN": -408.0, "n_null": 21, "n": 100} 
+fa01/scores.csv {"auc": 0.8738, "ap": 0.8332, "n_scored": 399, "n": 399} 

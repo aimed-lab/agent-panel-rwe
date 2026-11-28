@@ -1,0 +1,102 @@
+{
+ "measured": true,
+ "complete": true,
+ "total_cost_usd": 0.8501,
+ "totals": {
+  "input_tokens": 6594,
+  "output_tokens": 109927,
+  "cache_read_input_tokens": 2295787,
+  "cache_creation_input_tokens": 246469,
+  "total_tokens": 116521,
+  "total_cost_usd": 0.8500774900000001
+ },
+ "by_agent": {
+  "panel": 0.0649,
+  "anchor_writer": 0.0139,
+  "assessor": 0.2515,
+  "blind_check": 0.0801,
+  "judge_completeness": 0.0917,
+  "judge_correctness": 0.1246,
+  "judge_groundedness": 0.1118,
+  "resolver": 0.1115
+ },
+ "tokens_by_agent": {
+  "panel": {
+   "input_tokens": 1896,
+   "output_tokens": 74110,
+   "cache_read_input_tokens": 1253234,
+   "cache_creation_input_tokens": 121134,
+   "total_tokens": 76006
+  },
+  "anchor_writer": {
+   "input_tokens": 340,
+   "output_tokens": 830,
+   "cache_read_input_tokens": 11017,
+   "cache_creation_input_tokens": 1513,
+   "total_tokens": 1170
+  },
+  "assessor": {
+   "input_tokens": 755,
+   "output_tokens": 13076,
+   "cache_read_input_tokens": 252131,
+   "cache_creation_input_tokens": 37625,
+   "total_tokens": 13831
+  },
+  "blind_check": {
+   "input_tokens": 692,
+   "output_tokens": 2648,
+   "cache_read_input_tokens": 123115,
+   "cache_creation_input_tokens": 15984,
+   "total_tokens": 3340
+  },
+  "judge_completeness": {
+   "input_tokens": 720,
+   "output_tokens": 3986,
+   "cache_read_input_tokens": 156130,
+   "cache_creation_input_tokens": 13927,
+   "total_tokens": 4706
+  },
+  "judge_correctness": {
+   "input_tokens": 755,
+   "output_tokens": 5801,
+   "cache_read_input_tokens": 199610,
+   "cache_creation_input_tokens": 18055,
+   "total_tokens": 6556
+  },
+  "judge_groundedness": {
+   "input_tokens": 722,
+   "output_tokens": 5015,
+   "cache_read_input_tokens": 176962,
+   "cache_creation_input_tokens": 16985,
+   "total_tokens": 5737
+  },
+  "resolver": {
+   "input_tokens": 714,
+   "output_tokens": 4461,
+   "cache_read_input_tokens": 123588,
+   "cache_creation_input_tokens": 21246,
+   "total_tokens": 5175
+  }
+ },
+ "sessions": 14,
+ "readable": 14,
+ "unreadable": 0,
+ "missing": 0,
+ "unpriced": 0,
+ "why": "",
+ "executor": {
+  "source": "roles",
+  "executors": [
+   {
+    "harness": "claude-sdk",
+    "model": "claude-haiku-5-5"
+   }
+  ],
+  "roles": {
+   "worker": {
+    "harness": "claude-sdk",
+    "model": "claude-haiku-5-5"
+   }
+  }
+ }
+}

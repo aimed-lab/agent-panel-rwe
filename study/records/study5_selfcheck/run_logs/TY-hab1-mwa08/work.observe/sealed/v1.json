@@ -1,0 +1,11 @@
+{
+ "alternatives.json": "dbdb76b925f4e1f83b7363da7f700212fe05cbb7bb7a19bbd837d43873bcc8fa",
+ "contract.json": "9277eb2a74895d86379956a0e4dc75a83b6bc8c2586808b6ee5d351c3d19861f",
+ "decisions.json": "215399cf199f6787f618e6e32b9a468abdc01b92de07e835512fcd177bfb7ea6",
+ "detect.py": "48b8f8ba5a944810adbc3db08921938d7aca8827ab225f64753a493f31f2bcf0",
+ "flagged_rows.csv": "ae278e5665bada927cc30435bbc8f57304f0fef42c5511570a290ad48ad95c4a",
+ "manifest.json": "8b275f2ec98ff67771b4263ebc3a1f6217505d66f8a8452c8dedb223bcc0b5f6",
+ "notes.md": "4b8b83f21590e5e0fa3dcd5fb54cbc2124d37d259a44ae4a445c7724b9fb1c7d",
+ "plan.json": "eee6060dd451b3c04d1b3414bc900d0a636e1bf333cef49c00ed0f366e7abe32",
+ "rule.json": "11c601b96db7c0030bbc1b5dfd7dd4dc4f8e6e4b27348ae66123d0215d8f6886"
+}

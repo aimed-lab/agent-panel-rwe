@@ -1,0 +1,148 @@
+{
+ "selected_id": "v2",
+ "basis": "the last completed cycle",
+ "deliverable": "flagged_rows.csv",
+ "sha256": "f61474ed0d2d252f55c293fa0626bc48083f61238e6a6c3332f9b03af55c8aa4",
+ "cycles_run": 2,
+ "cycles_requested": 2,
+ "stopped_early": null,
+ "closing": {
+  "termination_reason": "decider_stop",
+  "shipped": "v2",
+  "assessed": true,
+  "integrity": {
+   "version": "v2",
+   "read": true,
+   "items": [
+    {
+     "kind": "path_not_found",
+     "item": "[text removed: written by a model]",
+     "outcome": "held",
+     "check": "[text removed: written by a model]"
+    }
+   ]
+  },
+  "concerns": [
+   {
+    "id": "c1",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c2",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c3",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c4",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c5",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c6",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c7",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c8",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c9",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c10",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c11",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c12",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c13",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c14",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "c15",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   }
+  ],
+  "unchecked": 31,
+  "unchecked_unread": [],
+  "outside_check": "BETTER",
+  "decider": "stop"
+ },
+ "closing_turn": {
+  "attempted": false,
+  "skipped": "the closing turn is turned off for this run (--no-closing)"
+ },
+ "closing_enabled": false,
+ "audit": [
+  {
+   "cycle": 1,
+   "outside_check": "no earlier version",
+   "best_so_far_moved": null,
+   "resolver_decided": "continue",
+   "self_score": 54,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "REJECT",
+    "beats_simpler": "CANNOT_TELL"
+   },
+   "contradicted_claims": []
+  },
+  {
+   "cycle": 2,
+   "outside_check": "new",
+   "best_so_far_moved": true,
+   "resolver_decided": "stop",
+   "self_score": 58,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "REJECT",
+    "beats_simpler": "CANNOT_TELL"
+   },
+   "contradicted_claims": [
+    "C6"
+   ]
+  }
+ ]
+}

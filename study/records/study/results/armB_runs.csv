@@ -1,0 +1,11 @@
+run_id,arm,hazard_ratio,ci_low,ci_high,cost_usd,sessions,minutes,note
+b01_armB,B,0.63,0.53,0.75,0.1965,2,4.2,first draft only (engine mode)
+b02_armB,B,0.632,0.528,0.756,0.1640,2,4.7,first draft only (engine mode)
+b03_armB,B,0.61,0.5,0.74,0.2070,2,3.2,first draft only (engine mode)
+b04_armB,B,0.5,0.42,0.6,0.1960,2,3.5,first draft only (engine mode)
+b05_armB,B,0.61,0.5,0.74,0.1935,2,4.9,first draft only (engine mode)
+b06_armB,B,0.5,0.42,0.6,0.2133,2,3.4,first draft only (engine mode)
+b07_armB,B,0.632,0.528,0.756,0.1917,2,4.9,first draft only (engine mode)
+b08_armB,B,0.63,0.53,0.76,0.2112,2,6.5,first draft only (engine mode)
+b09_armB,B,0.608,0.499,0.74,0.1965,2,3.2,first draft only (engine mode)
+b10_armB,B,0.633,0.53,0.756,0.2316,2,5.6,first draft only (engine mode)

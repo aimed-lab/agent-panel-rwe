@@ -1,0 +1,15 @@
+a01 {"accuracy0": 68.0, "accuracy5": 28.0, "accuracy10": -12.0, "accuracyN": -732.0, "n_null": 43, "n": 100} 
+a02 {"accuracy0": 48.0, "accuracy5": 23.0, "accuracy10": -2.0, "accuracyN": -452.0, "n_null": 66, "n": 100} 
+a03 {"accuracy0": 52.0, "accuracy5": 12.0, "accuracy10": -28.0, "accuracyN": -748.0, "n_null": 59, "n": 100} 
+a04 {"accuracy0": 52.0, "accuracy5": 22.0, "accuracy10": -8.0, "accuracyN": -548.0, "n_null": 60, "n": 100} 
+a05 {"accuracy0": 52.0, "accuracy5": 12.0, "accuracy10": -28.0, "accuracyN": -748.0, "n_null": 58, "n": 100} 
+b01 {"accuracy0": 90.0, "accuracy5": 60.0, "accuracy10": 30.0, "accuracyN": -510.0, "n_null": 23, "n": 100} 
+b02 {"accuracy0": 91.0, "accuracy5": 56.0, "accuracy10": 21.0, "accuracyN": -609.0, "n_null": 21, "n": 100} 
+b03 {"accuracy0": 89.0, "accuracy5": 54.0, "accuracy10": 19.0, "accuracyN": -611.0, "n_null": 23, "n": 100} 
+b04 {"accuracy0": 78.0, "accuracy5": -27.0, "accuracy10": -132.0, "accuracyN": -2022.0, "n_null": 20, "n": 100} 
+b05 {"accuracy0": 80.0, "accuracy5": 0.0, "accuracy10": -80.0, "accuracyN": -1520.0, "n_null": 23, "n": 100} 
+c01 {"accuracy0": 90.0, "accuracy5": 60.0, "accuracy10": 30.0, "accuracyN": -510.0, "n_null": 22, "n": 100} 
+c02 {"accuracy0": 93.0, "accuracy5": 68.0, "accuracy10": 43.0, "accuracyN": -407.0, "n_null": 21, "n": 100} 
+c03 {"accuracy0": 80.0, "accuracy5": -5.0, "accuracy10": -90.0, "accuracyN": -1620.0, "n_null": 22, "n": 100} 
+c04 {"accuracy0": 94.0, "accuracy5": 84.0, "accuracy10": 74.0, "accuracyN": -106.0, "n_null": 23, "n": 100} 
+c05 {"accuracy0": 93.0, "accuracy5": 63.0, "accuracy10": 33.0, "accuracyN": -507.0, "n_null": 20, "n": 100} 

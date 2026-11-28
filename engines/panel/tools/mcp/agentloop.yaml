@@ -1,0 +1,7 @@
+name: agentloop
+transport: http
+url: https://data-server.invalid/mcp
+tools: [list_mcp_tools, call_mcp_tool, create_project]
+headers:
+  Authorization: ${AGENTLOOP_AUTHORIZATION}
+  X-AGENTLOOP-Session: ${AGENTLOOP_SESSION}

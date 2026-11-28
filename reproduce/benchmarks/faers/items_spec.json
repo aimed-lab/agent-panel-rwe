@@ -1,0 +1,24 @@
+{
+ "fields": [
+  {
+   "from": "exposureName",
+   "to": "drug",
+   "lower": true
+  },
+  {
+   "from": "outcomeId",
+   "to": "outcome",
+   "map": {
+    "500000301": "acute liver failure (acute liver injury)",
+    "500000401": "acute kidney injury (acute renal failure)",
+    "500000801": "acute myocardial infarction",
+    "500001003": "upper gastrointestinal bleeding"
+   }
+  }
+ ],
+ "label": "groundTruth",
+ "seed": 20261123,
+ "id_column": "pair_id",
+ "id_format": "p%03d",
+ "expect_rows": 399
+}

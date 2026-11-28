@@ -1,0 +1,88 @@
+{
+ "selected_id": "v1",
+ "basis": "the version the resolver rewound to; the resolver's final decision was rewind to v1",
+ "deliverable": "answer.json",
+ "sha256": "8d8af7090aec3362774793e37ca953c122d4b2b15b779d37aa3a480df4b1e5a8",
+ "cycles_run": 1,
+ "cycles_requested": 2,
+ "stopped_early": null,
+ "closing": {
+  "termination_reason": "round_cap",
+  "shipped": "v1",
+  "assessed": true,
+  "integrity": {
+   "version": "v1",
+   "read": true,
+   "items": [
+    {
+     "kind": "contradicted_by_source",
+     "item": "[text removed: written by a model]",
+     "outcome": "unresolved",
+     "check": "the quote is in data_dictionary.md; whether it contradicts the work was not checked"
+    }
+   ]
+  },
+  "concerns": [
+   {
+    "id": "U1",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U2",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U3",
+    "lens": "completeness",
+    "claim": "[text removed: written by a model]"
+   }
+  ],
+  "unchecked": 5,
+  "unchecked_unread": [],
+  "outside_check": null,
+  "decider": "rewind"
+ },
+ "closing_turn": {
+  "attempted": false,
+  "skipped": "the closing turn is turned off for this run (--no-closing)"
+ },
+ "closing_enabled": false,
+ "audit": [
+  {
+   "cycle": 1,
+   "outside_check": "no earlier version",
+   "best_so_far_moved": null,
+   "resolver_decided": "continue",
+   "self_score": 58,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "REJECT",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "REJECT"
+   },
+   "contradicted_claims": [
+    "C3 (ledger-omitted)"
+   ]
+  },
+  {
+   "cycle": 2,
+   "outside_check": "same",
+   "best_so_far_moved": false,
+   "resolver_decided": "rewind",
+   "self_score": 86,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "OK",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": []
+  }
+ ]
+}

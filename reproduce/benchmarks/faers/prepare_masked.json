@@ -1,0 +1,56 @@
+{
+ "about": "Builds the names-masked task folder from the output of prepare.json. Run with: --var src=<the same download folder> --var visible=<the names-visible task folder> --var out=<masked task folder> --var keys=<the same keys folder>. The code-to-name map goes to the keys folder only.",
+ "vars": {
+  "seed": "20261123"
+ },
+ "steps": [
+  {
+   "do": "tool",
+   "args": [
+    "mask",
+    "--items",
+    "${visible}/pairs.csv",
+    "--column",
+    "drug",
+    "--seed",
+    "${seed}",
+    "--code-format",
+    "D%03d",
+    "--out",
+    "${out}/pairs.csv",
+    "--map-out",
+    "${keys}/code_map.csv",
+    "--occurrences",
+    "${src}/compact/drug.tsv",
+    "--match-columns",
+    "drugname,prod_ai",
+    "--keep-columns",
+    "quarter,primaryid,caseid,role_cod",
+    "--occ-out",
+    "${out}/exposure.tsv",
+    "--code-column",
+    "drug_code"
+   ]
+  },
+  {
+   "do": "copy",
+   "from": "${src}/compact/reac.tsv",
+   "to": "${out}/reac.tsv"
+  },
+  {
+   "do": "copy",
+   "from": "${src}/compact/case.tsv",
+   "to": "${out}/case.tsv"
+  },
+  {
+   "do": "copy",
+   "from": "${here}/task_masked.md",
+   "to": "${out}/task.md"
+  },
+  {
+   "do": "verify",
+   "sums": "${here}/INPUT_SHA256SUMS_masked",
+   "in": "${out}"
+  }
+ ]
+}

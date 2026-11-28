@@ -1,0 +1,2 @@
+Run CYCLE 2 only, then stop and report.
+No reviewer has looked at your work and there are no review files. Re-read ./task.md. Check your deliverable against every requirement, test it where you can, and fix anything wrong. Build on ./panel/versions/v1. Seal as v2. If nothing needs fixing, say so and seal the same outputs as v2.

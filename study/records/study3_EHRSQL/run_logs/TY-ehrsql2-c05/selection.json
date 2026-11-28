@@ -1,0 +1,86 @@
+{
+ "selected_id": "v1",
+ "basis": "the version the resolver rewound to; the resolver's final decision was rewind to v1",
+ "deliverable": "prediction.json",
+ "sha256": "cea80fd60e28b773da6065c92a4ab5fd62250b63ec6d5c6b0d63592366d32a76",
+ "cycles_run": 1,
+ "cycles_requested": 2,
+ "stopped_early": null,
+ "closing": {
+  "termination_reason": "round_cap",
+  "shipped": "v1",
+  "assessed": true,
+  "integrity": {
+   "version": "v1",
+   "read": true,
+   "items": []
+  },
+  "concerns": [
+   {
+    "id": "U1",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U2",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U3",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U4",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   }
+  ],
+  "unchecked": 10,
+  "unchecked_unread": [],
+  "outside_check": null,
+  "decider": "rewind"
+ },
+ "closing_turn": {
+  "attempted": false,
+  "skipped": "the closing turn is turned off for this run (--no-closing)"
+ },
+ "closing_enabled": false,
+ "audit": [
+  {
+   "cycle": 1,
+   "outside_check": "no earlier version",
+   "best_so_far_moved": null,
+   "resolver_decided": "continue",
+   "self_score": 83,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": [
+    "C4"
+   ]
+  },
+  {
+   "cycle": 2,
+   "outside_check": "king",
+   "best_so_far_moved": false,
+   "resolver_decided": "rewind",
+   "self_score": 84,
+   "runner_checks": {
+    "changes_were_named": "CANNOT_TELL",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": []
+  }
+ ]
+}

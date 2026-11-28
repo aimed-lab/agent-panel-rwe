@@ -1,0 +1,4 @@
+20:39:08  === plain single pass: bundle [job folder 41502283]/engines/plain_single ===
+20:39:08    dispatch [job folder 41502283]/engines/plain_single
+20:40:31  === finished: single pass, reply 1290 chars ===
+20:40:31  === cost: $0.0421 over 1 sessions; by agent {'plain_single': 0.0421} ===

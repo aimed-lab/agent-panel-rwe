@@ -1,0 +1,4 @@
+answer_id,abs_log_hr_error,ci_contains_true_value,known_trap_avoided
+U01,0.3312857099339127,false,no
+U02,0.13762137787604767,true,yes
+U03,0.10536051565782623,true,yes

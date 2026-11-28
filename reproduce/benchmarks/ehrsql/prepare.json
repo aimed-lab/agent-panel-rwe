@@ -1,0 +1,71 @@
+{
+ "about": "Builds the task folder of the text-to-SQL task: the fixed sample of 100 test questions, the database, its schema and the task text. Run with: --var src=<download folder> --var out=<task folder> --accept-terms. Only the question file is read; the label file of the benchmark is never read or copied.",
+ "sources": [
+  {
+   "name": "EHRSQL 2024 shared task",
+   "licence": "CC-BY-4.0 (the repository). The database derives from the MIMIC-IV Clinical Database Demo v2.2, Open Database License v1.0.",
+   "terms": "https://github.com/glee4810/ehrsql-2024/blob/master/LICENSE ; https://physionet.org/content/mimic-iv-demo/2.2/"
+  }
+ ],
+ "vars": {
+  "commit": "f9e1aa0",
+  "seed": "20261123",
+  "n": "100",
+  "data": "data/mimic_iv"
+ },
+ "steps": [
+  {
+   "do": "git",
+   "url": "https://github.com/glee4810/ehrsql-2024",
+   "commit": "${commit}",
+   "to": "${src}/ehrsql-2024"
+  },
+  {
+   "do": "tool",
+   "args": [
+    "sample",
+    "--json",
+    "${src}/ehrsql-2024/${data}/test/data.json",
+    "--list-key",
+    "data",
+    "--id-field",
+    "id",
+    "--seed",
+    "${seed}",
+    "--n",
+    "${n}",
+    "--out",
+    "${out}/questions.json",
+    "--out-key",
+    "questions",
+    "--ids-out",
+    "${src}/sample_ids_recomputed.txt"
+   ]
+  },
+  {
+   "do": "copy",
+   "from": "${src}/ehrsql-2024/${data}/mimic_iv.sqlite",
+   "to": "${out}/mimic_iv.sqlite"
+  },
+  {
+   "do": "copy",
+   "from": "${src}/ehrsql-2024/${data}/mimic_iv.sql",
+   "to": "${out}/schema.sql"
+  },
+  {
+   "do": "copy",
+   "from": "${src}/ehrsql-2024/${data}/tables.json",
+   "to": "${out}/tables.json"
+  },
+  {
+   "do": "copy",
+   "from": "${here}/task.md",
+   "to": "${out}/task.md"
+  },
+  {
+   "do": "verify",
+   "sums": "${here}/INPUT_SHA256SUMS",
+   "in": "${out}"
+  }
+ ]
+}

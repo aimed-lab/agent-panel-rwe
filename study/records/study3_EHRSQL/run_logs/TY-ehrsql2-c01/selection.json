@@ -1,0 +1,86 @@
+{
+ "selected_id": "v2",
+ "basis": "the last completed cycle",
+ "deliverable": "prediction.json",
+ "sha256": "e3396a72e5876536c5ac4135286e055c6787cff77eb856f1467e445b6b28eb18",
+ "cycles_run": 2,
+ "cycles_requested": 2,
+ "stopped_early": null,
+ "closing": {
+  "termination_reason": "round_cap",
+  "shipped": "v2",
+  "assessed": true,
+  "integrity": {
+   "version": "v2",
+   "read": true,
+   "items": []
+  },
+  "concerns": [
+   {
+    "id": "U1",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U2",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U3",
+    "lens": "correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U4",
+    "lens": "groundedness",
+    "claim": "[text removed: written by a model]"
+   }
+  ],
+  "unchecked": 14,
+  "unchecked_unread": [],
+  "outside_check": "BETTER",
+  "decider": "continue"
+ },
+ "closing_turn": {
+  "attempted": false,
+  "skipped": "the closing turn is turned off for this run (--no-closing)"
+ },
+ "closing_enabled": false,
+ "audit": [
+  {
+   "cycle": 1,
+   "outside_check": "no earlier version",
+   "best_so_far_moved": null,
+   "resolver_decided": "continue",
+   "self_score": 73.5,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "REJECT",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": []
+  },
+  {
+   "cycle": 2,
+   "outside_check": "new",
+   "best_so_far_moved": true,
+   "resolver_decided": "continue",
+   "self_score": 75,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "REJECT",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": [
+    "C2"
+   ]
+  }
+ ]
+}

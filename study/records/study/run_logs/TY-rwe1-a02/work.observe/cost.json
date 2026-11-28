@@ -1,0 +1,32 @@
+{
+ "measured": true,
+ "complete": true,
+ "total_cost_usd": 0.062,
+ "totals": {
+  "input_tokens": 390,
+  "output_tokens": 3361,
+  "cache_read_input_tokens": 109800,
+  "cache_creation_input_tokens": 6640,
+  "total_tokens": 3751,
+  "total_cost_usd": 0.06197000000000001
+ },
+ "by_agent": {
+  "plain_single": 0.062
+ },
+ "tokens_by_agent": {
+  "plain_single": {
+   "input_tokens": 390,
+   "output_tokens": 3361,
+   "cache_read_input_tokens": 109800,
+   "cache_creation_input_tokens": 6640,
+   "total_tokens": 3751
+  }
+ },
+ "sessions": 1,
+ "readable": 1,
+ "unreadable": 0,
+ "missing": 0,
+ "unpriced": 0,
+ "why": "",
+ "executor": null
+}

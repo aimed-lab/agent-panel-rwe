@@ -1,0 +1,20 @@
+01:30:06  === panel: 2 cycles, bundle [job folder 41543745]/engines/panel, executor [{"harness": "codex", "model": "gpt-6-luna"}] ===
+01:30:06  the whole run has 180 minutes
+01:30:10  --- OBSERVE : ANCHOR ---
+01:30:10  dispatch [run root]/runs/TY-hab1-l23@luna_j/work.observe/bundle/panel/observe/anchor_writer
+01:30:27      anchor written from the question: [text removed: written by a model]
+01:30:27  === cycle 1 / 2 : WORKER ===
+01:30:27    dispatch [run root]/runs/TY-hab1-l23@luna_j/work.observe/bundle/panel
+01:33:24      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+01:33:24      sealed_hash        CANNOT_TELL  missing: manifest.json
+01:33:24      RETRY worker            once, told why: sealed_hash missing: manifest.json
+01:33:24    dispatch [run root]/runs/TY-hab1-l23@luna_j/work.observe/bundle/panel (resume d7df6b7c)
+01:33:35      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+01:33:35      sealed_hash        CANNOT_TELL  missing: manifest.json
+01:33:35      NUDGE worker            once: the turn ended without writing anything
+01:33:35    dispatch [run root]/runs/TY-hab1-l23@luna_j/work.observe/bundle/panel (resume d7df6b7c)
+01:33:46      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+01:33:46      sealed_hash        CANNOT_TELL  missing: manifest.json
+01:33:46  HALT: cycle 1 rejected after the worker: sealed_hash missing: manifest.json
+01:33:47  === cost: $0.0098 PARTIAL (0 missing, 1 unreadable, 0 without a price) over 2 sessions; by agent {'anchor_writer': 0.0098} ===
+01:33:47  === finished: cycles=1 decision= gate= halted=True cycle 1 rejected after the worker: sealed_hash missing: manifest.json ===

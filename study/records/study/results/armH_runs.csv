@@ -1,0 +1,11 @@
+run_id,arm,model,delivered,hazard_ratio,ci_low,ci_high,cycles_run,halted,cost_usd,sessions,minutes,closing_enabled,per_cycle_hr
+h01_armH,H,haiku all roles,v1,0.5026,0.4235,0.5966,2,False,0.2678,16,25.9,False,v1=0.5026;v2=0.5026
+h02_armH,H,haiku all roles,v1,0.492,0.413,0.584,2,False,0.2343,14,24.0,False,v1=0.492;v2=0.492
+h03_armH,H,haiku all roles,v1,0.502206,0.423096,0.596107,2,False,0.2531,15,26.6,False,v1=0.502206;v2=0.502206
+h04_armH,H,haiku all roles,v1,0.502,0.423,0.596,1,False,0.2123,15,20.0,False,v1=0.502;v2=0.502
+h05_armH,H,haiku all roles,v1,0.503,0.424,0.597,1,True,0.0781,7,8.2,,v1=0.503
+h06_armH,H,haiku all roles,v1,0.4961,0.4173,0.5898,2,False,0.2338,14,21.4,False,v1=0.4961;v2=0.4961
+h07_armH,H,haiku all roles,v1,0.5022,0.4231,0.5961,2,False,0.1914,14,17.1,False,v1=0.5022;v2=0.5022
+h08_armH,H,haiku all roles,v1,0.578,0.4761,0.7018,1,False,0.22,15,20.4,False,v1=0.578;v2=0.578
+h09_armH,H,haiku all roles,v2,0.5029,0.4236,0.5969,2,False,0.2211,14,20.3,False,v1=0.5029;v2=0.5029
+h10_armH,H,haiku all roles,v1,0.5022,0.4231,0.5961,2,False,0.2714,15,24.6,False,v1=0.5022;v2=0.5022

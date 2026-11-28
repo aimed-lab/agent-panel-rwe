@@ -1,0 +1,96 @@
+{
+ "measured": true,
+ "complete": true,
+ "total_cost_usd": 4.1885,
+ "totals": {
+  "input_tokens": 16843,
+  "output_tokens": 164130,
+  "cache_read_input_tokens": 7899566,
+  "cache_creation_input_tokens": 689412,
+  "total_tokens": 180973,
+  "total_cost_usd": 4.188472599999999
+ },
+ "by_agent": {
+  "panel": 1.0703,
+  "anchor_writer": 0.0395,
+  "assessor": 0.2745,
+  "blind_check": 0.0727,
+  "judge_completeness": 0.8537,
+  "judge_correctness": 0.9881,
+  "judge_groundedness": 0.7722,
+  "resolver": 0.1175
+ },
+ "tokens_by_agent": {
+  "panel": {
+   "input_tokens": 1432,
+   "output_tokens": 38516,
+   "cache_read_input_tokens": 3093864,
+   "cache_creation_input_tokens": 149159,
+   "total_tokens": 39948
+  },
+  "anchor_writer": {
+   "input_tokens": 1110,
+   "output_tokens": 2247,
+   "cache_read_input_tokens": 33051,
+   "cache_creation_input_tokens": 4598,
+   "total_tokens": 3357
+  },
+  "assessor": {
+   "input_tokens": 840,
+   "output_tokens": 11632,
+   "cache_read_input_tokens": 351849,
+   "cache_creation_input_tokens": 48508,
+   "total_tokens": 12472
+  },
+  "blind_check": {
+   "input_tokens": 754,
+   "output_tokens": 2737,
+   "cache_read_input_tokens": 131669,
+   "cache_creation_input_tokens": 12255,
+   "total_tokens": 3491
+  },
+  "judge_completeness": {
+   "input_tokens": 3981,
+   "output_tokens": 35004,
+   "cache_read_input_tokens": 1354852,
+   "cache_creation_input_tokens": 144095,
+   "total_tokens": 38985
+  },
+  "judge_correctness": {
+   "input_tokens": 4032,
+   "output_tokens": 38623,
+   "cache_read_input_tokens": 1637909,
+   "cache_creation_input_tokens": 172003,
+   "total_tokens": 42655
+  },
+  "judge_groundedness": {
+   "input_tokens": 3932,
+   "output_tokens": 30450,
+   "cache_read_input_tokens": 1167432,
+   "cache_creation_input_tokens": 137257,
+   "total_tokens": 34382
+  },
+  "resolver": {
+   "input_tokens": 762,
+   "output_tokens": 4921,
+   "cache_read_input_tokens": 128940,
+   "cache_creation_input_tokens": 21537,
+   "total_tokens": 5683
+  }
+ },
+ "sessions": 39,
+ "readable": 39,
+ "unreadable": 0,
+ "missing": 0,
+ "unpriced": 0,
+ "why": "",
+ "executor": {
+  "source": "bundle",
+  "executors": [
+   {
+    "harness": "claude-sdk",
+    "model": "claude-sonnet-5-5"
+   }
+  ]
+ }
+}

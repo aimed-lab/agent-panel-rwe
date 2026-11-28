@@ -1,0 +1,37 @@
+{
+ "about": "Builds the task folder of the data-quality audit from the benchmark's public repository. Run with: --var src=<download folder> --var out=<task folder> --accept-terms. Only the eight agent-visible tables are copied; the benchmark's tests, labels, solution and authoring folders are never copied into the task folder.",
+ "sources": [
+  {
+   "name": "HealthAgentBench, task ehr_data_quality_task_combined",
+   "licence": "MIT (the repository). The tables derive from the MIMIC-IV Clinical Database Demo v2.2, Open Database License v1.0.",
+   "terms": "https://github.com/microsoft/HealthAgentBench/blob/main/LICENSE ; https://physionet.org/content/mimic-iv-demo/2.2/"
+  }
+ ],
+ "vars": {
+  "commit": "6f070d7b7c3380cbdf8a2981febfc1ea2560797a",
+  "task": "tasks/ehr_data_quality_task_combined"
+ },
+ "steps": [
+  {
+   "do": "git",
+   "url": "https://github.com/microsoft/HealthAgentBench",
+   "commit": "${commit}",
+   "to": "${src}/HealthAgentBench"
+  },
+  {
+   "do": "copy",
+   "from": "${src}/HealthAgentBench/${task}/environment/data/csv",
+   "to": "${out}/data/csv"
+  },
+  {
+   "do": "copy",
+   "from": "${here}/task.md",
+   "to": "${out}/task.md"
+  },
+  {
+   "do": "verify",
+   "sums": "${here}/INPUT_SHA256SUMS",
+   "in": "${out}"
+  }
+ ]
+}

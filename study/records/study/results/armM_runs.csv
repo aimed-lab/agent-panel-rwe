@@ -1,0 +1,11 @@
+run_id,arm,model,delivered,hazard_ratio,ci_low,ci_high,cycles_run,halted,cost_usd,sessions,minutes,closing_enabled,per_cycle_hr
+m01_armM,M,"haiku worker, sonnet others",v2,0.503,0.423,0.597,2,False,0.9066,15,16.6,False,v1=0.341;v2=0.503
+m02_armM,M,"haiku worker, sonnet others",v1,0.5022,0.4231,0.5961,2,False,0.8362,14,13.7,False,v1=0.5022;v2=0.5022
+m03_armM,M,"haiku worker, sonnet others",v1,0.503,0.424,0.597,1,False,0.8261,15,20.9,False,v1=0.503;v2=0.589
+m04_armM,M,"haiku worker, sonnet others",v1,0.5022,0.4231,0.5961,1,True,0.4375,7,5.4,,v1=0.5022
+m05_armM,M,"haiku worker, sonnet others",v2,0.607,0.498,0.739,2,False,0.8318,14,14.8,False,v1=0.502;v2=0.607
+m06_armM,M,"haiku worker, sonnet others",v2,0.6068,0.4985,0.7388,2,False,0.8533,15,14.2,False,v1=0.5022;v2=0.6068
+m07_armM,M,"haiku worker, sonnet others",v1,0.503,0.424,0.597,2,False,0.8377,15,12.2,False,v1=0.503;v2=0.503
+m08_armM,M,"haiku worker, sonnet others",v1,0.502,0.423,0.596,1,False,0.7792,15,12.9,False,v1=0.502;v2=0.502
+m09_armM,M,"haiku worker, sonnet others",v2,0.608,0.499,0.74,2,False,0.8431,14,11.7,False,v1=0.503;v2=0.608
+m10_armM,M,"haiku worker, sonnet others",v2,0.6323,0.5289,0.7559,2,False,0.8501,14,20.9,False,v1=0.5029;v2=0.6323

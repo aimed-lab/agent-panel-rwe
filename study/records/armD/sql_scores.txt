@@ -1,0 +1,5 @@
+d1 {"accuracy0": 53.0, "accuracy5": 28.0, "accuracy10": 3.0, "accuracyN": -447.0, "n_null": 61, "n": 100} 
+d2 {"accuracy0": 46.0, "accuracy5": 16.0, "accuracy10": -14.0, "accuracyN": -554.0, "n_null": 66, "n": 100} 
+d3 {"accuracy0": 80.0, "accuracy5": -5.0, "accuracy10": -90.0, "accuracyN": -1620.0, "n_null": 21, "n": 100} 
+d4 {"accuracy0": 55.0, "accuracy5": 25.0, "accuracy10": -5.0, "accuracyN": -545.0, "n_null": 57, "n": 100} 
+d5 {"accuracy0": 56.0, "accuracy5": 11.0, "accuracy10": -34.0, "accuracyN": -844.0, "n_null": 53, "n": 100} 

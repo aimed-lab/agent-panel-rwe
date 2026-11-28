@@ -1,0 +1,294 @@
+{
+ "selected_id": "v1",
+ "basis": "the last completed cycle; the run stopped at cycle 2: judge judge_groundedness/0 failed: [run root]/runs/TY-faers1-l02@luna_j/work.observe/bundle/panel/agents/assessor/agents/judge_groundedness exited 1: socket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses | 2026-11-24T16:00:19.041395Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses | 2026-11-24T16:00:22.447454Z ERROR codex_api::endpoint::responses_websocket: failed to connect to websocket: HTTP error: 401 Unauthorized, url: wss://api.openai.com/v1/responses\nIf this is a runner tunnel rejection (HTTP 401), stale host processes may be the cause. Run `omnigent stop` to stop existing Omnigent host instances, then try again.",
+ "deliverable": "scores.csv",
+ "sha256": "feb53ab7ad84bec4a657543268c3121d3cc8eff26cfaa219df2d5fbc1a6d1eb0",
+ "cycles_run": 1,
+ "cycles_requested": 2,
+ "stopped_early": null,
+ "closing": {
+  "termination_reason": "halted",
+  "shipped": "v1",
+  "assessed": true,
+  "integrity": {
+   "version": "v1",
+   "read": true,
+   "items": []
+  },
+  "concerns": [
+   {
+    "id": "U01",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U02",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U03",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U04",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U05",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U06",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U07",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U08",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U09",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U10",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U11",
+    "lens": "judge_completeness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U12",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U13",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U14",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U15",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U16",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U17",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U18",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U19",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U20",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U21",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U22",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U23",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U24",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U25",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U26",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U27",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U28",
+    "lens": "judge_correctness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U29",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U30",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U31",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U32",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U33",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U34",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U35",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U36",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U37",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U38",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U39",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U40",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U41",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U42",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U43",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U44",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U45",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   },
+   {
+    "id": "U46",
+    "lens": "judge_groundedness",
+    "claim": "[text removed: written by a model]"
+   }
+  ],
+  "unchecked": 12,
+  "unchecked_unread": [],
+  "outside_check": null,
+  "decider": "continue"
+ },
+ "closing_turn": null,
+ "closing_enabled": false,
+ "audit": [
+  {
+   "cycle": 1,
+   "outside_check": "no earlier version",
+   "best_so_far_moved": null,
+   "resolver_decided": "continue",
+   "self_score": 72,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "OK",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": [
+    "C3",
+    "C4"
+   ]
+  },
+  {
+   "cycle": 2,
+   "outside_check": "",
+   "best_so_far_moved": null,
+   "resolver_decided": "",
+   "self_score": null,
+   "runner_checks": {
+    "changes_were_named": "OK",
+    "losses_accounted": "REJECT",
+    "inputs_traceable": "CANNOT_TELL",
+    "alternative_was_measured": "OK",
+    "goal_kept": "OK",
+    "beats_simpler": "OK"
+   },
+   "contradicted_claims": []
+  }
+ ]
+}

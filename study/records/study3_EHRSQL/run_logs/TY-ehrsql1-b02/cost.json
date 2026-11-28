@@ -1,0 +1,48 @@
+{
+ "measured": true,
+ "complete": true,
+ "total_cost_usd": 0.4427,
+ "totals": {
+  "input_tokens": 744,
+  "output_tokens": 24114,
+  "cache_read_input_tokens": 585877,
+  "cache_creation_input_tokens": 56580,
+  "total_tokens": 24858,
+  "total_cost_usd": 0.44266570000000005
+ },
+ "by_agent": {
+  "panel": 0.4313,
+  "anchor_writer": 0.0114
+ },
+ "tokens_by_agent": {
+  "panel": {
+   "input_tokens": 404,
+   "output_tokens": 23474,
+   "cache_read_input_tokens": 574860,
+   "cache_creation_input_tokens": 55303,
+   "total_tokens": 23878
+  },
+  "anchor_writer": {
+   "input_tokens": 340,
+   "output_tokens": 640,
+   "cache_read_input_tokens": 11017,
+   "cache_creation_input_tokens": 1277,
+   "total_tokens": 980
+  }
+ },
+ "sessions": 2,
+ "readable": 2,
+ "unreadable": 0,
+ "missing": 0,
+ "unpriced": 0,
+ "why": "",
+ "executor": {
+  "source": "bundle",
+  "executors": [
+   {
+    "harness": "claude-sdk",
+    "model": "claude-sonnet-5-5"
+   }
+  ]
+ }
+}

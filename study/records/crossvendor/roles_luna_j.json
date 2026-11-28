@@ -1,0 +1,2 @@
+{"roles": {"judges": {"harness": "codex", "model": "gpt-6-luna", "provider": "codex", "reasoning_effort": "medium", "sandbox_type": "none", "timeout_s": 3600,
+  "prices": {"gpt-6-luna": {"input": 0.1, "cached_input": 0.01, "output": 0.5}}}}}

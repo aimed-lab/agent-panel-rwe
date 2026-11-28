@@ -1,0 +1,5 @@
+Your file and shell tools are deferred: before your first file read, write or shell command, call ToolSearch with the query "select:mcp__omnigent__sys_os_read,mcp__omnigent__sys_os_write,mcp__omnigent__sys_os_shell". Tools named Read, Write or Bash do not exist here.
+
+Run CYCLE 2 only, then stop and report.
+No reviewer has looked at your work and there are no review files. Re-read ./task.md. Check your deliverable against every requirement, test it where you can, and fix anything wrong. Build on ./panel/versions/v1. Seal as v2. If nothing needs fixing, say so and seal the same outputs as v2.
+If you write a program, this run has its own Python environment at ./.venv. Install what the task needs with ./.venv/bin/pip and run your program with ./.venv/bin/python. The runner re-runs your program with that same interpreter to check it, so anything you install anywhere else (/tmp, your home directory) will not be there when it does.

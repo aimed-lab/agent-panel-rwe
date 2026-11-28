@@ -1,0 +1,25 @@
+spec_version: 1
+name: plain-single
+description: >-
+  One agent, one pass: no rulebook, no roles, no cycles, no judges. Reads ./task.md and does it.
+skills: none
+executor:
+  type: omnigent
+  model: claude-sonnet-5-5
+  config:
+    harness: claude-sdk
+prompt: |
+  Do the task in ./task.md, in one pass.
+
+  Read ./task.md and follow it exactly, including the file it asks you to write.
+  You have no reviewer, no judges and no revision loop. Produce your best single
+  answer, then stop and report.
+
+async: true
+cancellable: true
+timers: false
+os_env:
+  type: caller_process
+  cwd: .
+  sandbox:
+    type: none

@@ -1,0 +1,86 @@
+{
+ "measured": true,
+ "complete": true,
+ "total_cost_usd": 0.0781,
+ "totals": {
+  "input_tokens": 3763,
+  "output_tokens": 83876,
+  "cache_read_input_tokens": 1317158,
+  "cache_creation_input_tokens": 180955,
+  "total_tokens": 87639,
+  "total_cost_usd": 0.078105255
+ },
+ "by_agent": {
+  "panel": 0.0137,
+  "anchor_writer": 0.001,
+  "assessor": 0.0441,
+  "judge_completeness": 0.0061,
+  "judge_correctness": 0.0085,
+  "judge_groundedness": 0.0048
+ },
+ "tokens_by_agent": {
+  "panel": {
+   "input_tokens": 658,
+   "output_tokens": 16106,
+   "cache_read_input_tokens": 263108,
+   "cache_creation_input_tokens": 23485,
+   "total_tokens": 16764
+  },
+  "anchor_writer": {
+   "input_tokens": 361,
+   "output_tokens": 1649,
+   "cache_read_input_tokens": 12530,
+   "cache_creation_input_tokens": 0,
+   "total_tokens": 2010
+  },
+  "assessor": {
+   "input_tokens": 1134,
+   "output_tokens": 48338,
+   "cache_read_input_tokens": 629081,
+   "cache_creation_input_tokens": 107837,
+   "total_tokens": 49472
+  },
+  "judge_completeness": {
+   "input_tokens": 528,
+   "output_tokens": 5337,
+   "cache_read_input_tokens": 126852,
+   "cache_creation_input_tokens": 16804,
+   "total_tokens": 5865
+  },
+  "judge_correctness": {
+   "input_tokens": 606,
+   "output_tokens": 7618,
+   "cache_read_input_tokens": 208602,
+   "cache_creation_input_tokens": 20300,
+   "total_tokens": 8224
+  },
+  "judge_groundedness": {
+   "input_tokens": 476,
+   "output_tokens": 4828,
+   "cache_read_input_tokens": 76985,
+   "cache_creation_input_tokens": 12529,
+   "total_tokens": 5304
+  }
+ },
+ "sessions": 7,
+ "readable": 7,
+ "unreadable": 0,
+ "missing": 0,
+ "unpriced": 0,
+ "why": "",
+ "executor": {
+  "source": "roles",
+  "executors": [
+   {
+    "harness": "claude-sdk",
+    "model": "claude-haiku-5-5"
+   }
+  ],
+  "roles": {
+   "default": {
+    "harness": "claude-sdk",
+    "model": "claude-haiku-5-5"
+   }
+  }
+ }
+}

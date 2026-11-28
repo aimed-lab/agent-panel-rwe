@@ -1,0 +1,102 @@
+2026-11-27 05:57:02 pair 01: checksums equal the lock file (13 lines)
+2026-11-27 05:57:03 pair 01: queue before: [queue listing removed]
+2026-11-27 05:57:03 pair 01: submitted A=41599073 B=41599074 (ssh rc=0)
+2026-11-27 06:13:17 pair 01: ended: 41599073|mwA01|COMPLETED|2026-11-27T05:57:04|2026-11-27T06:12:38|00:15:34|[node];41599074|mwB01|COMPLETED|2026-11-27T05:57:04|2026-11-27T06:04:03|00:06:59|[node];
+2026-11-27 06:13:18 pair 01: COST TY-hab1-mwa01 4.6457 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 06:13:18 pair 01: INFO TY-hab1-mwa01 sealed=v1,v2 last="06:12:34  === finished: cycles=2 decision=stop gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 06:13:18 pair 01: COST TY-hab1-mwb01 1.1109 agents=panel
+2026-11-27 06:13:18 pair 01: INFO TY-hab1-mwb01 sealed=v1,v2 last="06:03:59  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 06:13:18 pair 01: INFO TY-hab1-mwb01 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 06:13:18 pair 01: TOTAL 5.968
+2026-11-27 06:13:18 ALL REQUESTED PAIRS DONE
+2026-11-27 06:13:33 pair 02: checksums equal the lock file (13 lines)
+2026-11-27 06:13:34 pair 02: queue before: [queue listing removed]
+2026-11-27 06:13:35 pair 02: submitted A=41599101 B=41599102 (ssh rc=0)
+2026-11-27 06:28:49 pair 02: ended: 41599101|mwA02|COMPLETED|2026-11-27T06:13:35|2026-11-27T06:27:55|00:14:20|[node];41599102|mwB02|COMPLETED|2026-11-27T06:13:35|2026-11-27T06:21:20|00:07:45|[node];
+2026-11-27 06:28:49 pair 02: COST TY-hab1-mwa02 3.8619 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 06:28:49 pair 02: INFO TY-hab1-mwa02 sealed=v1,v2 last="06:27:51  === finished: cycles=2 decision=stop gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 06:28:49 pair 02: COST TY-hab1-mwb02 0.6989 agents=panel
+2026-11-27 06:28:49 pair 02: INFO TY-hab1-mwb02 sealed=v1,v2 last="06:21:17  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 06:28:49 pair 02: INFO TY-hab1-mwb02 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 06:28:49 pair 02: TOTAL 10.528
+2026-11-27 06:28:51 pair 03: checksums equal the lock file (13 lines)
+2026-11-27 06:28:52 pair 03: queue before: [queue listing removed]
+2026-11-27 06:28:53 pair 03: submitted A=41599125 B=41599126 (ssh rc=0)
+2026-11-27 06:46:10 pair 03: ended: 41599125|mwA03|COMPLETED|2026-11-27T06:28:53|2026-11-27T06:45:14|00:16:21|[node];41599126|mwB03|COMPLETED|2026-11-27T06:28:53|2026-11-27T06:35:29|00:06:36|[node];
+2026-11-27 06:46:11 pair 03: COST TY-hab1-mwa03 4.3387 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 06:46:11 pair 03: INFO TY-hab1-mwa03 sealed=v1,v2 last="06:45:10  === finished: cycles=2 decision=stop gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 06:46:11 pair 03: COST TY-hab1-mwb03 0.7806 agents=panel
+2026-11-27 06:46:11 pair 03: INFO TY-hab1-mwb03 sealed=v1,v2 last="06:35:25  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 06:46:11 pair 03: INFO TY-hab1-mwb03 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 06:46:11 pair 03: TOTAL 15.648
+2026-11-27 06:46:12 pair 04: checksums equal the lock file (13 lines)
+2026-11-27 06:46:13 pair 04: queue before: [queue listing removed]
+2026-11-27 06:46:14 pair 04: submitted A=41599160 B=41599161 (ssh rc=0)
+2026-11-27 07:05:32 pair 04: ended: 41599160|mwA04|COMPLETED|2026-11-27T06:46:14|2026-11-27T07:05:21|00:19:07|[node];41599161|mwB04|COMPLETED|2026-11-27T06:46:14|2026-11-27T06:52:22|00:06:08|[node];
+2026-11-27 07:05:33 pair 04: COST TY-hab1-mwa04 5.0319 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 07:05:33 pair 04: INFO TY-hab1-mwa04 sealed=v1,v2 last="07:05:18  === finished: cycles=2 decision=continue gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 07:05:33 pair 04: COST TY-hab1-mwb04 0.7778 agents=panel
+2026-11-27 07:05:33 pair 04: INFO TY-hab1-mwb04 sealed=v1,v2 last="06:52:18  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 07:05:33 pair 04: INFO TY-hab1-mwb04 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 07:05:33 pair 04: TOTAL 21.457
+2026-11-27 07:05:34 pair 05: checksums equal the lock file (13 lines)
+2026-11-27 07:05:35 pair 05: queue before: [queue listing removed]
+2026-11-27 07:05:36 pair 05: submitted A=41599201 B=41599202 (ssh rc=0)
+2026-11-27 07:22:56 pair 05: ended: 41599201|mwA05|COMPLETED|2026-11-27T07:05:36|2026-11-27T07:22:03|00:16:27|[node];41599202|mwB05|COMPLETED|2026-11-27T07:05:36|2026-11-27T07:12:53|00:07:17|[node];
+2026-11-27 07:22:57 pair 05: COST TY-hab1-mwa05 4.1248 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 07:22:57 pair 05: INFO TY-hab1-mwa05 sealed=v1,v2 last="07:21:26  === finished: cycles=2 decision=continue gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 07:22:57 pair 05: COST TY-hab1-mwb05 0.9744 agents=panel
+2026-11-27 07:22:57 pair 05: INFO TY-hab1-mwb05 sealed=v1,v2 last="07:12:50  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 07:22:57 pair 05: INFO TY-hab1-mwb05 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 07:22:57 pair 05: TOTAL 26.557
+2026-11-27 07:22:58 pair 06: checksums equal the lock file (13 lines)
+2026-11-27 07:22:59 pair 06: queue before: [queue listing removed]
+2026-11-27 07:23:00 pair 06: submitted A=41599232 B=41599233 (ssh rc=0)
+2026-11-27 07:39:16 pair 06: ended: 41599232|mwA06|COMPLETED|2026-11-27T07:23:01|2026-11-27T07:39:06|00:16:05|[node];41599233|mwB06|COMPLETED|2026-11-27T07:23:01|2026-11-27T07:28:54|00:05:53|[node];
+2026-11-27 07:39:17 pair 06: COST TY-hab1-mwa06 4.1885 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 07:39:17 pair 06: INFO TY-hab1-mwa06 sealed=v1,v2 last="07:39:02  === finished: cycles=2 decision=stop gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 07:39:17 pair 06: COST TY-hab1-mwb06 0.8033 agents=panel
+2026-11-27 07:39:17 pair 06: INFO TY-hab1-mwb06 sealed=v1,v2 last="07:28:50  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 07:39:17 pair 06: INFO TY-hab1-mwb06 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 07:39:17 pair 06: TOTAL 31.548
+2026-11-27 07:39:18 pair 07: checksums equal the lock file (13 lines)
+2026-11-27 07:39:19 pair 07: queue before: [queue listing removed]
+2026-11-27 07:39:20 pair 07: submitted A=41599255 B=41599256 (ssh rc=0)
+2026-11-27 07:56:38 pair 07: ended: 41599255|mwA07|COMPLETED|2026-11-27T07:39:20|2026-11-27T07:56:08|00:16:48|[node];41599256|mwB07|COMPLETED|2026-11-27T07:39:20|2026-11-27T07:45:38|00:06:18|[node];
+2026-11-27 07:56:38 pair 07: COST TY-hab1-mwa07 4.6747 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 07:56:38 pair 07: INFO TY-hab1-mwa07 sealed=v1,v2 last="07:56:04  === finished: cycles=2 decision=stop gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 07:56:38 pair 07: COST TY-hab1-mwb07 0.9087 agents=panel
+2026-11-27 07:56:38 pair 07: INFO TY-hab1-mwb07 sealed=v1,v2 last="07:45:34  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 07:56:38 pair 07: INFO TY-hab1-mwb07 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 07:56:38 pair 07: TOTAL 37.132
+2026-11-27 07:56:40 pair 08: checksums equal the lock file (13 lines)
+2026-11-27 07:56:41 pair 08: queue before: [queue listing removed]
+2026-11-27 07:56:41 pair 08: submitted A=41599284 B=41599285 (ssh rc=0)
+2026-11-27 08:16:00 pair 08: ended: 41599284|mwA08|COMPLETED|2026-11-27T07:56:42|2026-11-27T08:15:37|00:18:55|[node];41599285|mwB08|COMPLETED|2026-11-27T07:56:42|2026-11-27T08:02:40|00:05:58|[node];
+2026-11-27 08:16:02 pair 08: COST TY-hab1-mwa08 4.3424 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 08:16:02 pair 08: INFO TY-hab1-mwa08 sealed=v1,v2 last="08:15:33  === finished: cycles=2 decision=stop gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 08:16:02 pair 08: COST TY-hab1-mwb08 0.752 agents=panel
+2026-11-27 08:16:02 pair 08: INFO TY-hab1-mwb08 sealed=v1,v2 last="08:02:17  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 08:16:02 pair 08: INFO TY-hab1-mwb08 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 08:16:02 pair 08: TOTAL 42.226
+2026-11-27 08:16:03 pair 09: checksums equal the lock file (13 lines)
+2026-11-27 08:16:04 pair 09: queue before: [queue listing removed]
+2026-11-27 08:16:05 pair 09: submitted A=41599368 B=41599369 (ssh rc=0)
+2026-11-27 08:33:23 pair 09: ended: 41599368|mwA09|COMPLETED|2026-11-27T08:16:06|2026-11-27T08:32:49|00:16:43|[node];41599369|mwB09|COMPLETED|2026-11-27T08:16:06|2026-11-27T08:22:38|00:06:32|[node];
+2026-11-27 08:33:23 pair 09: COST TY-hab1-mwa09 4.7799 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 08:33:23 pair 09: INFO TY-hab1-mwa09 sealed=v1,v2 last="08:32:45  === finished: cycles=2 decision=continue gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 08:33:23 pair 09: COST TY-hab1-mwb09 0.835 agents=panel
+2026-11-27 08:33:23 pair 09: INFO TY-hab1-mwb09 sealed=v1,v2 last="08:22:16  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 08:33:23 pair 09: INFO TY-hab1-mwb09 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 08:33:23 pair 09: TOTAL 47.841
+2026-11-27 08:33:25 pair 10: checksums equal the lock file (13 lines)
+2026-11-27 08:33:25 pair 10: queue before: [queue listing removed]
+2026-11-27 08:33:26 pair 10: submitted A=41599413 B=41599414 (ssh rc=0)
+2026-11-27 08:48:42 pair 10: ended: 41599413|mwA10|COMPLETED|2026-11-27T08:33:27|2026-11-27T08:48:17|00:14:50|[node];41599414|mwB10|COMPLETED|2026-11-27T08:33:27|2026-11-27T08:43:56|00:10:29|[node];
+2026-11-27 08:48:43 pair 10: COST TY-hab1-mwa10 4.1904 agents=panel,anchor_writer,assessor,blind_check,judge_completeness,judge_correctness,judge_groundedness,resolver
+2026-11-27 08:48:43 pair 10: INFO TY-hab1-mwa10 sealed=v1,v2 last="08:48:13  === finished: cycles=2 decision=continue gate=CONSISTENT_ONLY halted=False  ==="
+2026-11-27 08:48:43 pair 10: COST TY-hab1-mwb10 1.0245 agents=panel
+2026-11-27 08:48:43 pair 10: INFO TY-hab1-mwb10 sealed=v1,v2 last="08:43:52  === finished: cycles=2 decision= gate= halted=True v2 is sealed (group B: one self-check turn, no review) ==="
+2026-11-27 08:48:43 pair 10: INFO TY-hab1-mwb10 prompts_sent=2 expected_cycle2_prompt=1 resumes=1 sessions=1
+2026-11-27 08:48:43 pair 10: TOTAL 53.056
+2026-11-27 08:48:43 ALL REQUESTED PAIRS DONE

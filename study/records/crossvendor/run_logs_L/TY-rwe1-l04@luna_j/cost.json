@@ -1,0 +1,113 @@
+{
+ "measured": true,
+ "complete": true,
+ "total_cost_usd": 0.7254,
+ "totals": {
+  "input_tokens": 84357,
+  "output_tokens": 43523,
+  "cache_read_input_tokens": 2126071,
+  "cache_creation_input_tokens": 103106,
+  "total_tokens": 1242504,
+  "total_cost_usd": 0.7253944400000001
+ },
+ "by_agent": {
+  "panel": 0.3381,
+  "anchor_writer": 0.0133,
+  "assessor": 0.1929,
+  "blind_check": 0.0668,
+  "judge_completeness": 0.0062,
+  "judge_correctness": 0.0088,
+  "judge_groundedness": 0.0092,
+  "resolver": 0.0901
+ },
+ "tokens_by_agent": {
+  "panel": {
+   "input_tokens": 1090,
+   "output_tokens": 15907,
+   "cache_read_input_tokens": 507019,
+   "cache_creation_input_tokens": 50449,
+   "total_tokens": 16997
+  },
+  "anchor_writer": {
+   "input_tokens": 340,
+   "output_tokens": 776,
+   "cache_read_input_tokens": 11017,
+   "cache_creation_input_tokens": 1513,
+   "total_tokens": 1116
+  },
+  "assessor": {
+   "input_tokens": 722,
+   "output_tokens": 10833,
+   "cache_read_input_tokens": 230028,
+   "cache_creation_input_tokens": 24056,
+   "total_tokens": 11555
+  },
+  "blind_check": {
+   "input_tokens": 693,
+   "output_tokens": 1988,
+   "cache_read_input_tokens": 142119,
+   "cache_creation_input_tokens": 12524,
+   "total_tokens": 2681
+  },
+  "judge_completeness": {
+   "input_tokens": 19830,
+   "output_tokens": 2536,
+   "cache_read_input_tokens": 295936,
+   "cache_creation_input_tokens": 0,
+   "total_tokens": 318302
+  },
+  "judge_correctness": {
+   "input_tokens": 19881,
+   "output_tokens": 3947,
+   "cache_read_input_tokens": 482944,
+   "cache_creation_input_tokens": 0,
+   "total_tokens": 506772
+  },
+  "judge_groundedness": {
+   "input_tokens": 41089,
+   "output_tokens": 3526,
+   "cache_read_input_tokens": 335744,
+   "cache_creation_input_tokens": 0,
+   "total_tokens": 380359
+  },
+  "resolver": {
+   "input_tokens": 712,
+   "output_tokens": 4010,
+   "cache_read_input_tokens": 121264,
+   "cache_creation_input_tokens": 14564,
+   "total_tokens": 4722
+  }
+ },
+ "sessions": 14,
+ "readable": 14,
+ "unreadable": 0,
+ "missing": 0,
+ "unpriced": 0,
+ "why": "",
+ "executor": {
+  "source": "roles",
+  "executors": [
+   {
+    "harness": "codex",
+    "model": "gpt-6-luna"
+   }
+  ],
+  "roles": {
+   "judges": {
+    "harness": "codex",
+    "model": "gpt-6-luna",
+    "provider": "codex",
+    "reasoning_effort": "medium",
+    "sandbox_type": "none",
+    "timeout_s": 3600,
+    "prices": {
+     "gpt-6-luna": {
+      "input": 0.1,
+      "cached_input": 0.01,
+      "output": 0.5
+     }
+    }
+   }
+  }
+ }
+}

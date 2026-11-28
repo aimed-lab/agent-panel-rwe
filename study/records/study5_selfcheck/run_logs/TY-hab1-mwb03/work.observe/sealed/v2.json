@@ -1,0 +1,9 @@
+{
+ "alternatives.json": "408b9166aa4e4e6b51b0a86151efb033833a815f49d1d4a41f40f22dcc27f8c8",
+ "decisions.json": "6ebf37b611aadfcf9775cce910a349552d61f102f073afb324355a1d7e03452b",
+ "detect.py": "f3e0a54bcefa55eec244cb8e74fc5e02a15dc4d3d2e5a28bed356cc34b314531",
+ "flagged_rows.csv": "1501eeccd760473a0e05ad3c1735946547de66431e3a7d95bc1c616394898a7b",
+ "manifest.json": "b632e8fbc7ab04beb1966091273c3383245ae7530c315ead1da6fcdfb4afcb5e",
+ "notes.md": "09c4d918655873a0ff5681deeffc51b75e1b5302dc76eab90e5a3d31b7e4ae04",
+ "rule.json": "f4154b50b5fb50fdecf8e32cb5689ed0bd6f82527c9161f60dc180007ef916da"
+}

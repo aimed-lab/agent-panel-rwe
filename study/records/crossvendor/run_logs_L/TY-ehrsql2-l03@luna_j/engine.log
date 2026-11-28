@@ -1,0 +1,7 @@
+00:33:54  === panel: 2 cycles, bundle [job folder 41543005]/engines/panel, executor [{"harness": "codex", "model": "gpt-6-luna"}] ===
+00:33:54  the whole run has 180 minutes
+00:33:58  --- OBSERVE : ANCHOR ---
+00:33:58  dispatch [run root]/runs/TY-ehrsql2-l03@luna_j/work.observe/bundle/panel/observe/anchor_writer
+00:34:14      anchor written from the question: [text removed: written by a model]
+00:34:14  === cycle 1 / 2 : WORKER ===
+00:34:14    dispatch [run root]/runs/TY-ehrsql2-l03@luna_j/work.observe/bundle/panel

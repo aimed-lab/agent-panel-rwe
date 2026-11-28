@@ -1,0 +1,111 @@
+{
+ "about": "Builds the task folder of the drug-safety pilot (names visible): six quarters of public reports reduced to three tables, and the list of 399 drug-outcome pairs without labels. Run with: --var src=<download folder> --var out=<task folder> --var keys=<a folder outside every task folder> --accept-terms. The reference labels and the key go to the keys folder only. Needs R (Rscript) for one step, to read the reference set.",
+ "sources": [
+  {
+   "name": "FDA Adverse Event Reporting System, quarterly ASCII files",
+   "licence": "Public data of the US Food and Drug Administration; read the FDA's notes on the limits of the data.",
+   "terms": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html"
+  },
+  {
+   "name": "OMOP reference set (file data/omopReferenceSet.rda of the OHDSI MethodEvaluation package)",
+   "licence": "Apache License 2.0 (the package's DESCRIPTION file)",
+   "terms": "https://github.com/OHDSI/MethodEvaluation"
+  }
+ ],
+ "steps": [
+  {
+   "do": "download",
+   "url": "https://fis.fda.gov/content/Exports/faers_ascii_2013q1.zip",
+   "to": "${src}/faers/faers_ascii_2013q1.zip"
+  },
+  {
+   "do": "download",
+   "url": "https://fis.fda.gov/content/Exports/faers_ascii_2013q2.zip",
+   "to": "${src}/faers/faers_ascii_2013q2.zip"
+  },
+  {
+   "do": "download",
+   "url": "https://fis.fda.gov/content/Exports/faers_ascii_2013q3.zip",
+   "to": "${src}/faers/faers_ascii_2013q3.zip"
+  },
+  {
+   "do": "download",
+   "url": "https://fis.fda.gov/content/Exports/faers_ascii_2014q2.zip",
+   "to": "${src}/faers/faers_ascii_2014q2.zip"
+  },
+  {
+   "do": "download",
+   "url": "https://fis.fda.gov/content/Exports/faers_ascii_2014q3.zip",
+   "to": "${src}/faers/faers_ascii_2014q3.zip"
+  },
+  {
+   "do": "download",
+   "url": "https://fis.fda.gov/content/Exports/faers_ascii_2014q4.zip",
+   "to": "${src}/faers/faers_ascii_2014q4.zip"
+  },
+  {
+   "do": "download",
+   "url": "https://raw.githubusercontent.com/OHDSI/MethodEvaluation/main/data/omopReferenceSet.rda",
+   "to": "${src}/omopReferenceSet.rda"
+  },
+  {
+   "do": "run",
+   "argv": [
+    "Rscript",
+    "-e",
+    "load('${src}/omopReferenceSet.rda'); write.csv(omopReferenceSet, '${keys}/reference_set.csv', row.names=FALSE)"
+   ]
+  },
+  {
+   "do": "tool",
+   "args": [
+    "extract",
+    "--zip-glob",
+    "${src}/faers/faers_ascii_*.zip",
+    "--spec",
+    "${here}/extract_spec.json",
+    "--out",
+    "${src}/compact"
+   ]
+  },
+  {
+   "do": "tool",
+   "args": [
+    "items",
+    "--csv",
+    "${keys}/reference_set.csv",
+    "--spec",
+    "${here}/items_spec.json",
+    "--out",
+    "${out}/pairs.csv",
+    "--key-out",
+    "${keys}/key.csv"
+   ]
+  },
+  {
+   "do": "copy",
+   "from": "${src}/compact/drug.tsv",
+   "to": "${out}/drug.tsv"
+  },
+  {
+   "do": "copy",
+   "from": "${src}/compact/reac.tsv",
+   "to": "${out}/reac.tsv"
+  },
+  {
+   "do": "copy",
+   "from": "${src}/compact/case.tsv",
+   "to": "${out}/case.tsv"
+  },
+  {
+   "do": "copy",
+   "from": "${here}/task.md",
+   "to": "${out}/task.md"
+  },
+  {
+   "do": "verify",
+   "sums": "${here}/INPUT_SHA256SUMS",
+   "in": "${out}"
+  }
+ ]
+}

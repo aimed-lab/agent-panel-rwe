@@ -1,0 +1,21 @@
+01:34:41  === panel: 2 cycles, bundle [job folder 41543811]/engines/panel, executor [{"harness": "codex", "model": "gpt-6-luna"}] ===
+01:34:41  the whole run has 180 minutes
+01:34:45  --- OBSERVE : ANCHOR ---
+01:34:45  dispatch [run root]/runs/TY-hab1-l25@luna_j/work.observe/bundle/panel/observe/anchor_writer
+01:34:56  dispatch [run root]/runs/TY-hab1-l25@luna_j/work.observe/bundle/panel/observe/anchor_writer
+01:35:06      OBSERVE: no anchor (Expecting value: line 1 column 1 (char 0)); blind checks will be skipped
+01:35:06  === cycle 1 / 2 : WORKER ===
+01:35:06    dispatch [run root]/runs/TY-hab1-l25@luna_j/work.observe/bundle/panel
+01:35:17      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+01:35:17      sealed_hash        CANNOT_TELL  missing: manifest.json
+01:35:17      NUDGE worker            once: the turn ended without writing anything
+01:35:17    dispatch [run root]/runs/TY-hab1-l25@luna_j/work.observe/bundle/panel (resume 310f2d4d)
+01:35:28      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+01:35:28      sealed_hash        CANNOT_TELL  missing: manifest.json
+01:35:28      RETRY worker            once, told why: sealed_hash missing: manifest.json
+01:35:28    dispatch [run root]/runs/TY-hab1-l25@luna_j/work.observe/bundle/panel (resume 310f2d4d)
+01:35:39      adopt_outputs      OK           NOT_PROGRAM: no program declared; nothing to adopt
+01:35:39      sealed_hash        CANNOT_TELL  missing: manifest.json
+01:35:39  HALT: cycle 1 rejected after the worker: sealed_hash missing: manifest.json
+01:35:40  === cost: UNKNOWN (no session carried usage: UNKNOWN, not free) ===
+01:35:40  === finished: cycles=1 decision= gate= halted=True cycle 1 rejected after the worker: sealed_hash missing: manifest.json ===

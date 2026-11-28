@@ -1,0 +1,42 @@
+{
+ "tag_regex": "(\\d{4}q\\d)",
+ "tag_column": "quarter",
+ "delimiter": "$",
+ "encoding": "latin-1",
+ "max_missing_trailing": 3,
+ "tables": [
+  {
+   "member_prefix": "DRUG",
+   "member_suffix": ".txt",
+   "out": "drug",
+   "columns": [
+    "primaryid",
+    "caseid",
+    "role_cod",
+    "drugname",
+    "prod_ai"
+   ]
+  },
+  {
+   "member_prefix": "REAC",
+   "member_suffix": ".txt",
+   "out": "reac",
+   "columns": [
+    "primaryid",
+    "caseid",
+    "pt"
+   ]
+  },
+  {
+   "member_prefix": "DEMO",
+   "member_suffix": ".txt",
+   "out": "case",
+   "columns": [
+    "primaryid",
+    "caseid",
+    "caseversion",
+    "fda_dt"
+   ]
+  }
+ ]
+}

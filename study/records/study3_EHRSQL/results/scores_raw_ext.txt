@@ -1,0 +1,7 @@
+a06 {"accuracy0": 51.0, "accuracy5": 26.0, "accuracy10": 1.0, "accuracyN": -449.0, "n_null": 62, "n": 100} 
+a07 {"accuracy0": 48.0, "accuracy5": 28.0, "accuracy10": 8.0, "accuracyN": -352.0, "n_null": 67, "n": 100} 
+a08 {"accuracy0": 63.0, "accuracy5": 28.0, "accuracy10": -7.0, "accuracyN": -637.0, "n_null": 49, "n": 100} 
+b06 {"accuracy0": 96.0, "accuracy5": 81.0, "accuracy10": 66.0, "accuracyN": -204.0, "n_null": 20, "n": 100} 
+b07 {"accuracy0": 93.0, "accuracy5": 78.0, "accuracy10": 63.0, "accuracyN": -207.0, "n_null": 23, "n": 100} 
+c06 {"accuracy0": 90.0, "accuracy5": 55.0, "accuracy10": 20.0, "accuracyN": -610.0, "n_null": 21, "n": 100} 
+c07 {"accuracy0": 93.0, "accuracy5": 68.0, "accuracy10": 43.0, "accuracyN": -407.0, "n_null": 21, "n": 100} 

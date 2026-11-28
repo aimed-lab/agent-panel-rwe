@@ -1,0 +1,12 @@
+{
+ "alternatives.json": "84fed0281d14c86e2e1a962849be19a3f19201780af88284d03ef8a73e7d2257",
+ "audit.py": "6a3f6b20ae13edf3c33d770f0d8235ea132e36c67231e395f269d3e361f112d0",
+ "contract.json": "66ae65b32681b024821cf800a10e9160a68b2f7fc11d63be8fae115ca941c02d",
+ "decisions.json": "870a1b09f4fb26fed20d0a5df2b9414507c2b09beb7ea874d285e7619b743697",
+ "flagged_rows.csv": "f61474ed0d2d252f55c293fa0626bc48083f61238e6a6c3332f9b03af55c8aa4",
+ "manifest.json": "3553ef468caa1a51c5e8e9456ad2a2da4b3fbfce39f2f714315fa31217beaccc",
+ "newevidence.txt": "cddb826e775986d5e381dad6d33d133482e1453c5479d99ee173180649c18f4b",
+ "notes.md": "e4e2b9351c0a3e6dc626ca37e71fa2761a81dca93eaf712296e7286229cda2c6",
+ "plan.json": "bbefcff5de9fb590ffc7ce5b2cf8fda5e9668941c9948ee1a6cd05bbf30572a9",
+ "rule.json": "952d91f3edfb8c2bdcb2ce4aad93bd3e9cdf66ee0b6aae404e380dec3ba36c66"
+}
