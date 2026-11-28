@@ -1,0 +1,11 @@
+# Scheduler accounting record for six jobs of this study.
+# Output of the cluster scheduler's accounting command (sacct), pasted by one of the authors on 2026-11-28.
+# It covers these six jobs only; no other job of the study is in this record.
+# Columns: job number, job name, submit time, start time, end time, state. Times are the scheduler's clock.
+# The six lines below are exactly as pasted. See CORRECTIONS.md in this folder.
+41501513 rweB1 2026-11-22T19:02:47 2026-11-22T19:02:48 2026-11-22T19:09:19 COMPLETED
+41501514 rweB2 2026-11-22T19:02:47 2026-11-22T19:02:48 2026-11-22T19:11:38 COMPLETED
+41502281 rweA01 2026-11-22T20:35:29 2026-11-22T20:35:29 2026-11-22T20:38:07 COMPLETED
+41502579 h01 2026-11-22T21:19:26 2026-11-22T21:19:27 2026-11-22T21:46:44 COMPLETED
+41503604 rweH10 2026-11-22T22:23:53 2026-11-22T22:23:56 2026-11-22T22:49:37 COMPLETED
+41505444 sqlC2-01 2026-11-23T02:18:35 2026-11-23T02:18:37 2026-11-23T02:29:25 COMPLETED

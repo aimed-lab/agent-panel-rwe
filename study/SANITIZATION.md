@@ -54,7 +54,7 @@ The plan of the single-pass check: the hash recorded beside it is the SHA-256 of
 
 The two addenda state the hash of the frozen plan. That hash is the hash of the original frozen plan, not of the released copy.
 
-## Copied byte for byte (185 files)
+## Copied byte for byte (187 files)
 
 ```
 49a8cae9243ff1d4a237cecc5901ceb47df1aefcbaecf24cb3a4441072df539c  records/armD/costs_D.csv
@@ -88,6 +88,7 @@ ec079b4acbaeb9655348827b3e81060aa2ec5371521e7e2076f637df5ed0b6f0  records/crossv
 ec079b4acbaeb9655348827b3e81060aa2ec5371521e7e2076f637df5ed0b6f0  records/crossvendor/run_logs_L/TY-rwe1-l01@luna_j/cost.json
 18f90233117177bf5e664648f36aca4184ab16aa8137ca6e349253d6bbd7d351  records/crossvendor/scores_L_interim_2026-11-24.txt
 73abfa3d2185d8e97f2a602dac4ed2e305c3920659f06418b7db17b900296007  records/crossvendor/scores_author_L_v2_rwe1_raw.csv
+0ef10d48a66d797734ac72bd3287520fd8e00dff29e28e313a8f5c68dca9ac88  records/study/CORRECTIONS.md
 018e1f6d1f289019c96174b87b3cbe9b664b1ab59026afde822a1b30dfa81486  records/study/ORDER.csv
 30a4f9be600be356ae6b9654b00e919a1b2ac5001b12bc715da3897bdf6ca329  records/study/results/answers.csv
 3a9f41ae46a144324c0c9cefe01a7a6f71f32ad3bd88debccc4ba98c069039ba  records/study/results/armA_runs.csv
@@ -116,6 +117,7 @@ f544ac4aae946d10d66eaedad39c250baaad7130db0971f55fa6cd1c802e9c36  records/study/
 7195fc736cbd718d03241c59402bb5e422bba1fe5adb5827d44ddd4591256af0  records/study/run_logs/TY-rwe1-a08/work.observe/cost.json
 b110cbb01bc06a30b28c4684d85b718054fc119612875fdcadc8d067ed0c5aee  records/study/run_logs/TY-rwe1-a09/work.observe/cost.json
 32810a5dbe9080f0c1530ef89021e559d18b7f8a757557aebdb3fb9c01d0e204  records/study/run_logs/TY-rwe1-a10/work.observe/cost.json
+9da79375407213ac18b9d6c111843a6b200ca3aee258a7dd2beefba7b619c4fb  records/study/scheduler_record_six_jobs_2026-11-28.txt
 2cfcecaeca065abdde78d8832a227d94f247a28e46b9c5ab54ef922a4a10695d  records/study2_HAB/inputs/SHA256SUMS
 2621298a78f912d5a5a063b02faec5c3e9d1c7ae8ee7fbfbc8974104ed6459b8  records/study2_HAB/results/HAB_runs.csv
 97c8d4b56afc15623759554bc61b44194f868f28599bdb044117e1c32744e529  records/study2_HAB/results/HAB_runs_10.csv
