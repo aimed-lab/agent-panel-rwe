@@ -89,7 +89,7 @@ No logic, threshold or prompt wording was changed apart from the names. Each Pyt
 ## What is not in this repository
 
 - Benchmark inputs (no row of benchmark data), reference labels, scoring keys and the benchmarks' scorers. `reproduce/benchmarks/` holds task texts, question ids, checksums of the inputs as used, and plans that fetch the public sources.
-- The inputs, generator, reference analysis and evaluator of the treatment-effect task; they are held by the benchmark's author.
+- The inputs, generator, reference analysis and evaluator of the treatment-effect task; they are the benchmark author's and are not public. The first author held the task files and the scoring files during the study and scored the answers (`study/records/study/CORRECTION_RWE1_SCORING_2026-11-28.md`).
 - Delivered row files, SQL predictions and per-pair pilot scores.
 - The text of the judges' findings and of the workers' replies, and the model-written parts of logs and selection records.
 - The container image and the container entry script of the cluster runs, and the script of the single pass of the judges' model.

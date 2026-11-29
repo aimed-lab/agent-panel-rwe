@@ -86,7 +86,7 @@ def load():
     assert n_ref == len(mapped) == 30
     d["RWE-1"]["D"] = [abs(math.log(json.load(open(safe(f)))["hazard_ratio"] / reference))
                        for f in sorted(glob.glob(os.path.join(S, "armD/rwe1_answers/d*.json")))]
-    # Arm L on RWE-1: the ten values of the author's score sheet (blind ids R01-R10; the order does not matter).
+    # Arm L on RWE-1: the ten values of the returned score sheet (shuffled ids R01-R10; the order does not matter).
     sheet = rows("crossvendor/scores_author_L_v2_rwe1_raw.csv")
     d["RWE-1"]["L"] = [float(r["abs_log_hr_error"]) for r in sheet]
     d["TRAP"]["L"] = [r["known_trap_avoided"] == "yes" for r in sheet]

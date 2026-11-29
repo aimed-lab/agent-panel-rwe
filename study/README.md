@@ -12,7 +12,7 @@ Licence: not yet set by the authors for this folder. Until it is set, no licence
 |---|---|
 | Recompute the paper's summary numbers (means, medians, differences, permutation p-values, counts of attempts, deliveries and costs) from the per-run records | Yes. Run the script below. |
 | Check that a released protocol is the file whose hash the paper prints | Only through the authors' statement in `SANITIZATION.md`. Internal names were replaced in the released copies, so their hashes differ from the hashes of the originals. Both hashes are listed. Files copied byte for byte can be checked directly. |
-| Re-score a run (recall, precision, text-to-SQL score, error of a hazard ratio as scored) | No. The scorers need the benchmark data and the reference labels, and for the treatment-effect task the benchmark author's evaluator. None of these is here. |
+| Re-score a run (recall, precision, text-to-SQL score, error of a hazard ratio as scored) | No. The scorers need the benchmark data and the reference labels, and for the treatment-effect task the benchmark author's evaluator. None of these is here. The one exception is the error of a hazard ratio, which can be recomputed from the released hazard ratios as \|ln(HR / 0.70)\|. |
 | Re-run the model experiments and get the same runs | No. The runs used commercial models and a computing cluster, and model output is not deterministic. The procedure of three of the four benchmarks can be rerun with `reproduce/` in this repository (`REPRODUCIBILITY.md`); a rerun may give different results. |
 | Check that the code in this repository is the code used in the study | Only through the authors' statement in `../ENGINE_SANITIZATION.md`. Internal names and comments were removed, so the hashes of the released files differ from the hashes recorded for the originals (`records/study/engine_snapshot_MD5SUMS.txt`). Both hashes are listed. |
 
@@ -28,12 +28,12 @@ The script reads only files under `records/`, and the loaders in `analysis/make_
 
 ### What the script is
 
-The authors keep a longer script with 792 checks. It also reads the manuscript text, a reply from the benchmark author, internal notes and the private source code. The script here was made from it by one mechanical rule: a statement was removed when it reads a file that is not in this folder, or uses a value that came from such a file. 403 checks went out this way and 389 stayed. Seven numeric checks were added by hand, each the numeric half of a removed check; the three hand edits are described at the top of the script. That gives 396. Nine checks of the run records of the later self-check test (seal hashes, session identifiers, job states, costs and retries against the per-run table and the logs) were then added; the longer script does not have them. That gives 405.
+The authors keep a longer script with 792 checks. It also reads the manuscript text, the scoring note of 27 November 2026 for the judges' model alone (drafted with ChatGPT in the first author's scoring session, not written by the benchmark author), internal notes and the private source code. The script here was made from it by one mechanical rule: a statement was removed when it reads a file that is not in this folder, or uses a value that came from such a file. 403 checks went out this way and 389 stayed. Seven numeric checks were added by hand, each the numeric half of a removed check; the three hand edits are described at the top of the script. That gives 396. Nine checks of the run records of the later self-check test (seal hashes, session identifiers, job states, costs and retries against the per-run table and the logs) were then added; the longer script does not have them. That gives 405.
 
 The 403 removed checks, by the file they need:
 
 - 389 need the manuscript or cover-letter text. Most compare a sentence or a table cell with a value the script has already computed, or check wording. The values are still computed and printed here; the comparison with the printed paper is left to the reader.
-- 10 need the benchmark author's reply about the ten runs of the judges' model alone on the treatment-effect task (see below).
+- 10 need the scoring note of 27 November 2026 about the ten runs of the judges' model alone on the treatment-effect task (see below).
 - 2 need the engine's source code with its original names (how the code picks the delivered version).
 - 1 needs an internal note on the scheduler records. Related counts are recomputed here from the scheduler listing and the logs.
 - 1 is a wording check on the drawing script of Figure 1.
@@ -41,7 +41,7 @@ The 403 removed checks, by the file they need:
 ### What the script cannot recompute
 
 - **Scores as such.** Audit recall and precision, text-to-SQL scores and the pilot's AUC are read from the scorers' output files. The script computes means, medians and tests from them.
-- **Treatment-effect task (RWE-1), as scored.** Errors, interval coverage and the "known artifact avoided" flags are read from the score sheets returned by the benchmark author. Where the answer is released, the script also computes the error as |ln(HR / 0.70)|.
+- **Treatment-effect task (RWE-1), as scored.** Errors, interval coverage and the "known artifact avoided" flags are read from the returned score sheets. The first author produced them with the benchmark author's scorer through ChatGPT, not blinded to arm; the benchmark author later re-scored all 80 delivered answers and obtained identical values (`records/study/CORRECTION_RWE1_SCORING_2026-11-28.md`). Where the answer is released, the script also computes the error as |ln(HR / 0.70)|.
 - **RWE-1, the ten runs of the judges' model alone.** Their returned score sheet is part of a private reply and is not here. The errors are computed from the released answers. The count "0 of 10 avoided the known artifact" for these runs cannot be recomputed from this folder.
 - **Costs and times.** They are read from records written during the runs, and summed. Stage-1 costs are read from the per-run tables; the cost records, logs and selection records of stage 1 are included but not read by the script.
 - **The drug-safety pilot.** Its numbers are in the two pilot notes. The per-pair score files are not here.
@@ -72,7 +72,7 @@ A run has a cost record, a selection record or a log here when that file is in t
 
 ## Model-written text that is still here
 
-The RWE-1 answer files and answer sheets keep free text written by a model (the fields `method` and `assumptions_and_checks`). This text describes the benchmark's hidden artifact and quotes counts from the synthetic cohort. It was kept because it is part of the delivered answer that was scored. The benchmark author's score sheets are beside them.
+The RWE-1 answer files and answer sheets keep free text written by a model (the fields `method` and `assumptions_and_checks`). This text describes the benchmark's hidden artifact and quotes counts from the synthetic cohort. It was kept because it is part of the delivered answer that was scored. The returned score sheets are beside them.
 
 ## What was changed in the copies
 
@@ -82,7 +82,7 @@ Internal names, account names and a user id, the name of the cluster, folder pat
 
 - Benchmark inputs, including every row of MIMIC-IV demo data and of FAERS. Get them from the sources cited in the paper. Checksums of the inputs as used are in the `inputs/SHA256SUMS` files.
 - Reference labels, scoring keys and the benchmarks' scorers.
-- The inputs, generator, reference analysis and evaluator of RWE-1. They are held by the benchmark author.
+- The inputs, generator, reference analysis and evaluator of RWE-1. They are the benchmark author's and are not public; the first author held the task files and the scoring files during the study.
 - The task texts of the audit benchmark and of the pilot. They are not in `study/`; they are in `reproduce/benchmarks/` of this repository (the audit text is the benchmark's instruction, used under its MIT licence, with the changes listed there).
 - Delivered row files, SQL predictions and per-pair pilot scores.
 - The text of the judges' findings and of the workers' replies, and the model-written parts of logs and selection records.
@@ -93,4 +93,4 @@ Internal names, account names and a user id, the name of the cluster, folder pat
 
 ## Third-party material
 
-The audit task comes from HealthAgentBench and the text-to-SQL task from EHRSQL 2024; both use the open MIMIC-IV Clinical Database Demo. The pilot uses public FAERS files and a published reference set. None of their data, labels or scorers is redistributed here. The only item taken from a benchmark is the list of 100 question ids in `records/study3_EHRSQL/inputs/sample_ids.txt`. The RWE-1 scores in this folder were produced by the benchmark author's evaluator.
+The audit task comes from HealthAgentBench and the text-to-SQL task from EHRSQL 2024; both use the open MIMIC-IV Clinical Database Demo. The pilot uses public FAERS files and a published reference set. None of their data, labels or scorers is redistributed here. The only item taken from a benchmark is the list of 100 question ids in `records/study3_EHRSQL/inputs/sample_ids.txt`. The RWE-1 scores in this folder were produced with the benchmark author's evaluator, which the first author ran through ChatGPT.

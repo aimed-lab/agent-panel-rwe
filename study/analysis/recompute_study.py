@@ -14,15 +14,15 @@ checks, by the missing file, is printed before the last line and stored in NOT_H
 
 Hand edits (three), each keeping the numeric part of a check whose other part needed a missing file:
   1. The ten RWE-1 errors of the judges' model alone are computed here as |ln(HR / 0.70)| from the submitted answers
-     (released). The full script reads them from the benchmark author's reply and checks they equal this formula.
+     (released). The full script reads them from the scoring note of 27 November 2026 and checks they equal this formula.
   2. One check added beside it: none of those ten intervals contains 0.70, from the submitted limits.
   3. A block "release additions" at the end repeats six numeric checks without the manuscript sentence they also tested.
 
 What this script cannot recompute, and why:
   - Scores themselves (audit recall and precision, text-to-SQL reliability scores, the pilot's AUC). They are read from
     the scorers' output files. Re-scoring needs the benchmark data and the protected reference labels, which are not here.
-  - RWE-1 errors, interval coverage and "artifact avoided" flags as scored. They are read from the score sheets returned
-    by the benchmark author, whose evaluator, generator and reference analysis are not released. Where the script holds
+  - RWE-1 errors, interval coverage and "artifact avoided" flags as scored. They are read from the returned score sheets
+    (scored by the first author with the benchmark author's evaluator); the evaluator, generator and reference analysis are not released. Where the script holds
     the submitted answers, it also recomputes the error as |ln(HR / 0.70)|.
   - Costs and times. They are read from the cost records and logs written during the runs, and summed here.
   - Cell-by-cell comparisons of the printed tables with the records, sentence checks, word counts. These need the
@@ -34,7 +34,7 @@ Labels such as V7 or V12 in the comments name the draft in which a check was add
 
 FULL = 792                 # checks in the authors' full script
 NOT_HERE = {
-    "the benchmark author's reply file (private correspondence)": 10,
+    "the scoring note of 27 November 2026 for the judges' model alone (not released)": 10,
     "manuscript or cover-letter text (not released; a reader checks the numbers against the published paper)": 389,
     "internal review notes (not released)": 1,
     "the private framework source (excluded from the release)": 2,
@@ -668,7 +668,7 @@ ok("40 unfinished = 22 with a halt line (16 at a model call, 6 on the panel's ow
 
 # ---------------------------------------------------------------- V10: arm D score sheet, scheduler dates and job count, recall by error family, wording
 print("V10 additions:")
-# (1) arm D on RWE-1 has a score sheet returned by the benchmark's author; the values drawn (recomputed against 0.70) must equal it
+# (1) arm D on RWE-1 has a returned score sheet; the values drawn (recomputed against 0.70) must equal it
 d5 = list(csv.DictReader(open(B + "study/results/scores_returned_v5.csv")))
 ok("arm D sheet: ten rows, and its ten errors are the ten recomputed from the delivered answers against 0.70",
    (len(d5), all(abs(a - b_) < 1e-9 for a, b_ in zip(sorted(float(r["abs_log_hr_error"]) for r in d5), sorted(rw["D"])))), (10, True))

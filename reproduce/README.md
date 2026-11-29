@@ -135,7 +135,7 @@ Multiplying these means by the matrix counts gives about USD 236 for the 182 run
 
 ## 7. Score
 
-Scoring uses the benchmark's own scorer and labels, on your machine, outside every run folder. The commands are in each `benchmarks/<name>/README.md`. For the treatment-effect task only the benchmark's author can score.
+Scoring uses the benchmark's own scorer and labels, on your machine, outside every run folder. The commands are in each `benchmarks/<name>/README.md`. For the treatment-effect task the evaluator is the benchmark author's and is not released; a reader can recompute only the error, as `abs(log(HR / 0.70))`.
 
 Which file to score, as in the study:
 
